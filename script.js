@@ -8,7 +8,7 @@
   //    VIRUSTOTAL_URL example: 'https://www.virustotal.com/gui/file/...'
   // ============================================================
   var DOWNLOAD_URL = 'https://github.com/janrobpvs/GafferBoard/releases/latest';
-  var VIRUSTOTAL_URL = 'https://www.virustotal.com/gui/file/6fe34dadcbd17aef15654278ff97dde8741c6cf12e8530ee5e7cbc3cecf4db39';
+  var VIRUSTOTAL_URL = 'https://www.virustotal.com/gui/file/9a6f306f061df36b2663ca4318cbc29c9f08ac26d9b8a8dc445743e9958042d3';
   var ISSUES_URL = 'https://github.com/janrobpvs/GafferBoard/issues';
 
   // ============================================================
@@ -34,8 +34,8 @@
     c2h: 'Planlegg smartere overganger', c2p: 'Behold, lån ut, selg og kjøp, med ditt faktiske budsjett for hvert vindu.',
     c3h: 'Bygg for fremtiden', c3p: 'Følg ungdomstalenter og planlegg stallutviklingen flere sesonger frem.',
 
-    vBadge: 'Siste versjon: v1.1.1 · Windows 10/11 · 5 språk',
-    wnH3: 'Nytt i v1.1.1',
+    vBadge: 'Siste versjon: v1.1.2 · Windows 10/11 · 5 språk',
+    wnH3: 'Nytt i v1.1.2',
     wn1: '<strong>5 språk:</strong> Engelsk, norsk, tysk, fransk – og nå polsk.',
     wn2: '<strong>1-klikks auto-oppdatering:</strong> Sjekker GitHub Releases anonymt og verifiserer SHA-256-sjekksum automatisk.',
     wn3: '<strong>Oppgradert Shortlist:</strong> Ekte FM27-posisjonskjennskap (Natural / Accomplished), ubegrenset flernivå-sortering og markedsverdi ved stjernene.',
@@ -100,7 +100,7 @@
     dlH2: 'Klar til å bygge fremtidens stall?',
     dlP: 'Last ned GafferBoard i dag.',
     proof2: 'Ingen registrering. Ingen reklame. Ingen abonnement.',
-    dlLatest: 'Last ned siste versjon (v1.1.1)',
+    dlLatest: 'Last ned siste versjon (v1.1.2)',
 
     faqH2: 'Spørsmål',
     faqCat1: 'Kom i gang og kompatibilitet',
