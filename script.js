@@ -8,7 +8,7 @@
   //    VIRUSTOTAL_URL example: 'https://www.virustotal.com/gui/file/...'
   // ============================================================
   var DOWNLOAD_URL = 'https://github.com/janrobpvs/GafferBoard/releases/latest';
-  var VIRUSTOTAL_URL = 'https://www.virustotal.com/gui/file/9a6f306f061df36b2663ca4318cbc29c9f08ac26d9b8a8dc445743e9958042d3';
+  var VIRUSTOTAL_URL = 'https://www.virustotal.com/gui/file/111ca0f1d45ee3273d9b1bf25bd02206c1c016799c3b9013f9655a308a45b561';
   var ISSUES_URL = 'https://github.com/janrobpvs/GafferBoard/issues';
 
   // ============================================================
@@ -34,12 +34,12 @@
     c2h: 'Planlegg smartere overganger', c2p: 'Behold, lån ut, selg og kjøp, med ditt faktiske budsjett for hvert vindu.',
     c3h: 'Bygg for fremtiden', c3p: 'Følg ungdomstalenter og planlegg stallutviklingen flere sesonger frem.',
 
-    vBadge: 'Siste versjon: v1.1.2 · Windows 10/11 · 5 språk',
-    wnH3: 'Nytt i v1.1.2',
-    wn1: '<strong>5 språk:</strong> Engelsk, norsk, tysk, fransk – og nå polsk.',
-    wn2: '<strong>1-klikks auto-oppdatering:</strong> Sjekker GitHub Releases anonymt og verifiserer SHA-256-sjekksum automatisk.',
-    wn3: '<strong>Oppgradert Shortlist:</strong> Ekte FM27-posisjonskjennskap (Natural / Accomplished), ubegrenset flernivå-sortering og markedsverdi ved stjernene.',
-    wn4: '<strong>Desktop-forbedringer og sikkerhet:</strong> Fullskjermmodus (F11), krasjsikker profillagring og forsterket lokal sikkerhet.',
+    vBadge: 'Siste versjon: v1.2 · Windows 10/11 · 5 språk',
+    wnH3: 'Nytt i v1.2',
+    wn1: '<strong>Tryggere autolasting:</strong> Følger kun ditt linkede savegame, aldri en annen karriere i samme mappe.',
+    wn2: '<strong>Profiler aldri overskrevet:</strong> Lagre spør før den overskriver en eksisterende profil, og to klubber i samme save får separate profiler.',
+    wn3: '<strong>Bekreftede kjøp bevart ved lasting:</strong> Planen din forblir intakt når du laster opp på nytt, og ugjennomførte salg fjernes automatisk.',
+    wn4: '<strong>Tidligere overganger på side 3:</strong> Se dine gjennomførte overganger fra ferdige vinduer, og velg shortlistede erstattere direkte ved salg.',
 
     howH2: 'Slik fungerer GafferBoard',
     howIntro: 'Fra savet ditt til en plan du kan følge, steg for steg.',
@@ -100,7 +100,7 @@
     dlH2: 'Klar til å bygge fremtidens stall?',
     dlP: 'Last ned GafferBoard i dag.',
     proof2: 'Ingen registrering. Ingen reklame. Ingen abonnement.',
-    dlLatest: 'Last ned siste versjon (v1.1.2)',
+    dlLatest: 'Last ned siste versjon (v1.2)',
 
     faqH2: 'Spørsmål',
     faqCat1: 'Kom i gang og kompatibilitet',
