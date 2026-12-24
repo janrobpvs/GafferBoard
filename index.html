@@ -3,19 +3,19 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>GafferBoard – Free FM27 Squad &amp; Transfer Planner (Football Manager 27)</title>
-<meta name="description" content="Free FM27 squad planner and transfer tool for Football Manager 27. Reads your save directly (read-only) for depth charts, transfer budgets and AI Sporting Director insights.">
+<title>GafferBoard – Free FM27 Squad, Tactics &amp; Training Planner (Football Manager 27)</title>
+<meta name="description" content="Free FM27 companion app for Football Manager 27. Reads your save directly (read-only) for squad depth, tactics and match prep, training plans, transfer budgets, and Assistant Manager &amp; Sporting Director insights.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://janrobpvs.github.io/GafferBoard/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://janrobpvs.github.io/GafferBoard/">
 <meta property="og:site_name" content="GafferBoard">
-<meta property="og:title" content="GafferBoard – Free FM27 Squad &amp; Transfer Planner">
-<meta property="og:description" content="A free FM27 companion app that reads your save directly and works as a strategic Squad &amp; Transfer Planner. Map squad depth, plan transfers with your actual budgets, and get AI Sporting Director insights.">
+<meta property="og:title" content="GafferBoard – Free FM27 Squad, Tactics &amp; Training Planner">
+<meta property="og:description" content="A free FM27 companion app that reads your save directly. Map squad depth, prepare tactics and training, plan transfers with your actual budgets, and get Assistant Manager and Sporting Director insights.">
 <meta property="og:image" content="https://janrobpvs.github.io/GafferBoard/images/hero.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="GafferBoard – Free FM27 Squad &amp; Transfer Planner">
-<meta name="twitter:description" content="Free Football Manager 27 squad planner. Reads your FM27 save directly (read-only) for depth charts, budgets and AI Sporting Director insights.">
+<meta name="twitter:title" content="GafferBoard – Free FM27 Squad, Tactics &amp; Training Planner">
+<meta name="twitter:description" content="Free Football Manager 27 companion app. Reads your FM27 save directly (read-only) for squad depth, tactics, training and transfers.">
 <meta name="twitter:image" content="https://janrobpvs.github.io/GafferBoard/images/hero.png">
 <link rel="icon" type="image/png" href="images/gb-logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -30,9 +30,9 @@
       "@type": "SoftwareApplication",
       "name": "GafferBoard",
       "alternateName": "GafferBoard FM27 Squad Planner",
-      "softwareVersion": "1.2",
-      "inLanguage": ["en", "no", "de", "fr", "pl"],
-      "description": "Free FM27 squad and transfer planner for Football Manager 27. Reads your save directly (read-only) to map squad depth, plan transfers with actual budgets, and run AI Sporting Director analysis.",
+      "softwareVersion": "2.0",
+      "inLanguage": ["en", "no", "de", "fr", "es", "pl", "it", "pt", "tr"],
+      "description": "Free FM27 squad, tactics, training and transfer planner for Football Manager 27. Reads your save directly (read-only) to map squad depth, prepare tactics and training, plan transfers with actual budgets, and get Sporting Director and Assistant Manager analysis.",
       "url": "https://janrobpvs.github.io/GafferBoard/",
       "image": "https://janrobpvs.github.io/GafferBoard/images/hero.png",
       "applicationCategory": "UtilitiesApplication",
@@ -63,7 +63,7 @@
           "name": "Which languages are supported, and how do updates work?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "GafferBoard supports 5 languages: English, Norwegian, German, French and Polish. From v1.1 onward, the app includes a built-in one-click auto-updater that checks GitHub Releases anonymously and verifies every download with a SHA-256 checksum."
+            "text": "GafferBoard supports 9 languages: English, Norwegian, German, French, Spanish, Polish, Italian, Portuguese and Turkish. From v1.1 onward, the app includes a built-in one-click auto-updater that checks GitHub Releases anonymously and verifies every download with a SHA-256 checksum."
           }
         },
         {
@@ -127,7 +127,7 @@
           "name": "Do I need the AI features?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. The built-in Live Sporting Director analysis and replacement matching work locally without any AI setup. The written Deep AI report is optional and supports Google Gemini, OpenAI or Anthropic Claude with your own API key, or a local Ollama model on your PC."
+            "text": "No. The built-in Live Sporting Director analysis and replacement matching work locally without any AI. A written Deep AI report is coming soon."
           }
         },
         {
@@ -135,7 +135,7 @@
           "name": "What is the difference between Live Sporting Director and Deep AI?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Live Sporting Director runs automatically inside the app to flag contract warnings, missing replacements, unit ratings and ranked shortlist targets. Deep AI uses an LLM (Gemini, OpenAI, Claude or local Ollama) to generate a full written squad report tailored to your manager philosophy and traits."
+            "text": "Live Sporting Director runs automatically inside the app to flag contract warnings, missing replacements, unit ratings and ranked shortlist targets. Deep AI, a full written squad report from a language model, is coming soon and not available in this version."
           }
         },
         {
@@ -151,7 +151,23 @@
           "name": "What data does the app collect?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "None. GafferBoard runs 100% locally on your PC with zero tracking or telemetry. It only makes an anonymous version check against GitHub Releases (sending no personal or save data), and only connects to an AI provider if you choose to run an optional Deep AI report."
+            "text": "Nothing leaves your PC unless you choose to share it. GafferBoard runs 100% locally with no tracking, no ads and no account. It makes an anonymous version check against GitHub Releases (no personal or save data), sends nothing to any AI service in this version, and only sends anonymous usage counts if you explicitly say yes (off by default, can be switched off any time, never includes save files, club or player names or personal data)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does GafferBoard help with tactics, training and match preparation, not just transfers?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. GafferBoard's Tactics & Match Prep tools cover your Assistant Manager profile, injury risk, positions versus the league, team match stats and form over time, a weekly report and opponent scouting for your next match. The Training section suggests a weekly training schedule, individual training and development plans based on data-driven research, plus a welcome conversation to learn what matters most to you. The pre-match game plan and AI reports are coming soon."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is still coming soon in GafferBoard?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The Pre-Match Game Plan (concrete tactical and lineup suggestions against your next opponent), AI reports and the All-Knowing insight mode are coming soon. Everything else in Tactics, Training, Weekly Report and Pre-Match Opponent info is already available now."
           }
         },
         {
@@ -200,9 +216,9 @@
   <section class="hero">
     <div class="wrap hero-grid">
       <div>
-        <h1 data-i18n="h1">Manage Your Squad.<br>Plan Your Future.</h1>
-        <p class="tagline" data-i18n="tagline">The only FM squad planner you need?</p>
-        <p class="lead" data-i18n="lead">A free FM27 companion app that reads your save directly and works as a strategic Squad &amp; Transfer Planner. Map squad depth from first team to academy, plan transfers with your actual budgets, and get AI Sporting Director insights.</p>
+        <h1 data-i18n="h1">Manage Your Squad.<br>Master Your Season.</h1>
+        <p class="tagline" data-i18n="tagline">Squad planning, tactics, training and transfers — all in one free tool.</p>
+        <p class="lead" data-i18n="lead">A free FM27 companion app that reads your save directly. Map squad depth from first team to academy, get advice from your staff, plan transfers together with your DOF and scouting team, and plan tactical adjustments before the next match with advice from your Assistant Manager.</p>
       </div>
       <figure class="frame hero-img">
         <img src="images/hero.png" data-i18n-alt="heroAlt" alt="GafferBoard FM27 squad planner: youth team, first team and shortlist connected by transfers" fetchpriority="high">
@@ -223,16 +239,40 @@
           <p data-i18n="c2p">Keep, loan, sell and buy, with your actual budget for every window.</p>
         </article>
         <article class="card">
-          <h3 data-i18n="c3h">Build for the Future</h3>
-          <p data-i18n="c3p">Track youth prospects and plan squad development several seasons ahead.</p>
+          <h3 data-i18n="c3h">Tactics, Training &amp; Match Prep</h3>
+          <p data-i18n="c3p">Get Assistant Manager insights, opponent scouting and a data-driven training plan every week.</p>
         </article>
       </div>
+
+      <div class="why">
+        <h2 data-i18n="whyH2">Why GafferBoard?</h2>
+        <p class="intro" data-i18n="whyLead">Most FM27 tools do one thing well — scout players, plan your squad, or let you chat about your tactics. GafferBoard is the only one that reads your save directly and brings squad, tactics, training and transfers together in a single free app.</p>
+        <div class="cards">
+          <article class="card">
+            <h3 data-i18n="why1h">One tool, not three</h3>
+            <p data-i18n="why1p">Scouting, squad planning, tactics and training usually mean juggling several separate apps. GafferBoard replaces all of them with one program that reads your save directly.</p>
+          </article>
+          <article class="card">
+            <h3 data-i18n="why2h">Staff advice built into the workflow</h3>
+            <p data-i18n="why2p">No manual screen scans or chat windows. The Live Sporting Director and Weekly Report run automatically from your save, with AI reports coming soon.</p>
+          </article>
+          <article class="card">
+            <h3 data-i18n="why3h">Plan three seasons ahead</h3>
+            <p data-i18n="why3p">Map your First Team, U21 and U18 squads across three tactics and the next three seasons — not just where your squad stands today.</p>
+          </article>
+          <article class="card">
+            <h3 data-i18n="why4h">Completely free, always</h3>
+            <p data-i18n="why4p">No subscription, no Premium tier, and nothing to donate for to unlock features. No ads, no account, no tracking.</p>
+          </article>
+        </div>
+      </div>
+
       <div class="panel centre download-panel cta-panel">
-        <p class="release-badge" data-i18n="vBadge">Latest release: v1.2 · Windows 10/11 · 5 Languages</p>
+        <p class="release-badge" data-i18n="vBadge">Latest release: v2.0 · Windows 10/11 · 9 Languages</p>
         <h2 data-i18n="dlH2">Ready to build your future squad?</h2>
         <p data-i18n="dlP">Download GafferBoard today.</p>
         <p class="proof" data-i18n="proof2">No registration required. No advertisements. No subscriptions.</p>
-        <a class="btn big" href="#download" data-download data-i18n="dlLatest">Download Latest Release (v1.2)</a>
+        <a class="btn big" href="#download" data-download data-i18n="dlLatest">Download Latest Release (v2.0)</a>
       </div>
     </div>
   </section>
@@ -240,43 +280,212 @@
   <section id="how">
     <div class="wrap">
       <h2 data-i18n="howH2">How GafferBoard Works</h2>
-      <p class="intro" data-i18n="howIntro">From your save to a plan you can follow, step by step.</p>
+      <p class="intro" data-i18n="howIntro">From your save to a plan you can follow — tactics, training and transfers all in one place.</p>
 
-      <div class="row flip">
-        <div class="text">
-          <h3 data-i18n="r1h">Import Your Club</h3>
-          <p data-i18n="r1p1">Start from your own save. Load your FM27 save file and shortlists directly, or open a plan you saved earlier — with separate manual saves and crash-safe autosaves.</p>
-          <p data-i18n="r1p2">GafferBoard only reads your save and never modifies it. Switch freely between 5 languages (English, Norwegian, German, French and Polish) and press F11 anytime for fullscreen mode.</p>
-        </div>
-        <figure class="frame">
-          <button class="zoom" type="button" data-i18n-aria="zoom1" aria-label="Enlarge: Import your club"><img src="images/settings.png" loading="lazy" data-i18n-alt="r1alt" alt="The Load Data window where you choose your FM27 save, shortlists or a saved plan"></button>
-        </figure>
+      <div class="tabbar" role="tablist" aria-label="GafferBoard features">
+        <button type="button" role="tab" data-tab="import" aria-selected="true" data-i18n="tabImport">Import</button>
+        <button type="button" role="tab" data-tab="squad" aria-selected="false" data-i18n="tabSquad">Squad &amp; Analysis</button>
+        <button type="button" role="tab" data-tab="tactics" aria-selected="false" data-i18n="tabTactics">Tactics &amp; Match Prep</button>
+        <button type="button" role="tab" data-tab="training" aria-selected="false" data-i18n="tabTraining">Training</button>
+        <button type="button" role="tab" data-tab="ai" aria-selected="false" data-i18n="tabAi">AI &amp; Sporting Director</button>
+        <button type="button" role="tab" data-tab="recruit" aria-selected="false" data-i18n="tabRecruit">Recruitment &amp; Transfers</button>
+        <button type="button" role="tab" data-tab="club" aria-selected="false" data-i18n="tabClub">Club &amp; Profile</button>
       </div>
 
-      <!-- Understand Your Squad: two screenshots (lineup + transfers and successors). -->
-      <div class="group">
-        <div class="row">
+      <div class="tabpanel" data-tabpanel="import">
+        <div class="row flip">
           <div class="text">
-            <h3 data-i18n="u0h">Understand Your Squad</h3>
-            <h4 class="sub" data-i18n="uAh">See every position at a glance</h4>
-            <p data-i18n="uA1">View your First Team, U21 and U18 squads across all three tactics and the next three seasons, with up to three players per position. Show age, star rating, value or contract next to each name, and click the coloured dot to mark a player as keep, loan out, consider (for sale) or sell.</p>
-            <p data-i18n="uA2">It helps you answer questions like:</p>
-            <ul>
-              <li data-i18n="r2l1">Do I have enough cover on the left side?</li>
-              <li data-i18n="r2l3">Which youth player is closest to the first team?</li>
-              <li data-i18n="r2l4">What are my 1st and 2nd lineups?</li>
-              <li data-i18n="r2l5">How will my lineup evolve over the next three seasons?</li>
-            </ul>
+            <h3 data-i18n="r1h">Import Your Club</h3>
+            <p data-i18n="r1p1">Start from your own save. Load your FM27 save file and shortlists directly, or open a plan you saved earlier — with separate manual saves and crash-safe autosaves.</p>
+            <p data-i18n="r1p2">GafferBoard only reads your save and never modifies it. Switch freely between 9 languages (English, Norwegian, German, French, Spanish, Polish, Italian, Portuguese and Turkish) and press F11 anytime for fullscreen mode.</p>
           </div>
           <figure class="frame">
-            <button class="zoom" type="button" data-i18n-aria="zoomU1" aria-label="Enlarge: Lineup with player data"><img src="images/Lineup_data.png" loading="lazy" data-i18n-alt="uAalt" alt="FM27 squad depth chart and lineup view with your formation and player data on the pitch"></button>
+            <button class="zoom" type="button" data-i18n-aria="zoom1" aria-label="Enlarge: Import your club"><img src="images/settings.png" loading="lazy" data-i18n-alt="r1alt" alt="The Load Data window where you choose your FM27 save, shortlists or a saved plan"></button>
+          </figure>
+        </div>
+      </div>
+
+      <div class="tabpanel" data-tabpanel="squad">
+        <!-- Understand Your Squad: intro text, then player analysis and player profile. -->
+        <div class="group">
+          <div class="row solo">
+            <div class="text">
+              <h3 data-i18n="u0h">Understand Your Squad</h3>
+              <h4 class="sub" data-i18n="uAh">See every position at a glance</h4>
+              <p data-i18n="uA1">View your First Team, U21 and U18 squads across all three tactics and the next three seasons, with up to three players per position. Show age, star rating, value or contract next to each name, and click the coloured dot to mark a player as keep, loan out, consider (for sale) or sell.</p>
+              <p data-i18n="uA2">It helps you answer questions like:</p>
+              <ul>
+                <li data-i18n="r2l1">Do I have enough cover on the left side?</li>
+                <li data-i18n="r2l3">Which youth player is closest to the first team?</li>
+                <li data-i18n="r2l4">What are my 1st and 2nd lineups?</li>
+                <li data-i18n="r2l5">How will my lineup evolve over the next three seasons?</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="row flip">
+            <div class="text">
+              <h4 class="sub" data-i18n="uCh">Deep player analysis, built from your save</h4>
+              <p data-i18n="uC1">Compare every player across 36 stat and rating columns — value or percentile versus the league, goals, assists, xG, pass %, tackles, aerials and more — sorted, filtered and colour-coded so the standouts jump out.</p>
+            </div>
+            <figure class="frame">
+              <button class="zoom" type="button" data-i18n-aria="zoomU3" aria-label="Enlarge: Player analysis table"><img src="images/player-analysis.png" loading="lazy" data-i18n-alt="uCalt" alt="GafferBoard player analysis table: 36 stat and rating columns per player, value or percentile vs the league, with role fit and strengths and weaknesses"></button>
+            </figure>
+          </div>
+
+          <div class="row">
+            <div class="text">
+              <h4 class="sub" data-i18n="uDh">A full player profile for every squad member</h4>
+              <p data-i18n="uD1">Open any player's own report card: natural position map, role fit in and out of possession, full attribute breakdown with key and preferable attributes highlighted, hidden attributes, traits, contract clauses and where he fits in your current tactic.</p>
+            </div>
+            <figure class="frame">
+              <button class="zoom" type="button" data-i18n-aria="zoomU4" aria-label="Enlarge: Player profile"><img src="images/player-profile.png" loading="lazy" data-i18n-alt="uDalt" alt="GafferBoard AstMan player report: positions, role fit, full attribute breakdown, hidden attributes, traits and contract clauses"></button>
+            </figure>
+          </div>
+        </div>
+      </div>
+
+      <div class="tabpanel" data-tabpanel="tactics">
+        <div class="group">
+          <div class="row">
+            <div class="text">
+              <h3 data-i18n="tacH">Tactics &amp; Match Prep</h3>
+              <p data-i18n="tacIntro">A full picture of your team's shape and form, plus everything you need to prepare for the next opponent.</p>
+              <ul>
+                <li data-i18n="tacL1">Assistant Manager profile and injury risk</li>
+                <li data-i18n="tacL2">Positions vs. the league and team match stats</li>
+                <li data-i18n="tacL3">Team form over time</li>
+                <li data-i18n="tacL4">A weekly report summarising how your squad is doing</li>
+              </ul>
+            </div>
+            <figure class="frame">
+              <button class="zoom" type="button" data-i18n-aria="zoomTac" aria-label="Enlarge: Tactics overview"><img src="images/tactics-overview.png" loading="lazy" data-i18n-alt="tacOverviewAlt" alt="GafferBoard Weekly Report: upcoming matches overview, head-to-head comparison and weekly rotation advice"></button>
+            </figure>
+          </div>
+
+          <div class="row flip">
+            <div class="text">
+              <h4 class="sub" data-i18n="tacPreH">Pre-Match: know your opponent</h4>
+              <p data-i18n="tacPreP">Opponent info gives you the next opposition at a glance — their strengths, their recent head-to-head record against you, and what to look out for before kick-off. This is free and open to everyone.</p>
+            </div>
+            <figure class="frame">
+              <button class="zoom" type="button" data-i18n-aria="zoomPre" aria-label="Enlarge: Pre-match opponent info"><img src="images/prematch-opponent.png" loading="lazy" data-i18n-alt="prematchOpponentAlt" alt="GafferBoard Pre-Match Opponent info: scout report, opponent strengths, head-to-head duels and AstMan's match selection and rotation advice"></button>
+            </figure>
+          </div>
+
+          <div class="row coming">
+            <div class="text">
+              <h4 class="sub coming-sub" data-i18n="tacGameH">Pre-Match Game Plan <span class="soon-pill" data-i18n="soonPill">Coming soon</span></h4>
+              <p data-i18n="tacGameP">A game plan that turns your opponent scouting into concrete tactical and lineup suggestions for the next match. It is coming soon — the rest of this tab is available now.</p>
+            </div>
+            <figure class="frame coming-shot">
+              <button class="zoom" type="button" data-i18n-aria="zoomGame" aria-label="Enlarge: Pre-match game plan preview"><img src="images/prematch-gameplan.png" loading="lazy" data-i18n-alt="gameplanAlt" alt="GafferBoard Pre-Match Game Plan: tactical tweaks and walk-out card (coming soon)"><span class="coming-badge" data-i18n="soonPill">Coming soon</span></button>
+            </figure>
+          </div>
+        </div>
+      </div>
+
+      <div class="tabpanel" data-tabpanel="training">
+        <div class="group">
+          <div class="row">
+            <div class="text">
+              <h3 data-i18n="trH">Training</h3>
+              <h4 class="sub" data-i18n="trWeekH">Weekly training, suggested for you</h4>
+              <p data-i18n="trWeekP">GafferBoard proposes a weekly training schedule based on data-driven research, so you no longer have to build it from scratch every week. Review it, tweak it if you like, and move on.</p>
+            </div>
+            <figure class="frame">
+              <button class="zoom" type="button" data-i18n-aria="zoomTr1" aria-label="Enlarge: Weekly training plan"><img src="images/training-week.png" loading="lazy" data-i18n-alt="trWeekAlt" alt="GafferBoard weekly training plan: a rolling month of suggested training schedules with load and intensity"></button>
+            </figure>
+          </div>
+
+          <div class="row flip">
+            <div class="text">
+              <h4 class="sub" data-i18n="trMentorH">Optimised mentoring, one click and done</h4>
+              <p data-i18n="trMentorP">Tired of your assistant manager constantly asking you about mentor groups in FM27? Use GafferBoard's optimised mentoring setup instead — click through it once, save, and forget about it.</p>
+            </div>
+            <figure class="frame">
+              <button class="zoom" type="button" data-i18n-aria="zoomTr2" aria-label="Enlarge: Mentoring setup"><img src="images/training-mentoring.png" loading="lazy" data-i18n-alt="trMentorAlt" alt="GafferBoard mentoring groups: suggested mentors and mentees per group, with young players covered"></button>
+            </figure>
+          </div>
+
+          <div class="row">
+            <div class="text">
+              <h4 class="sub" data-i18n="trCoachPlaceH">The right coach for the right session</h4>
+              <p data-i18n="trCoachPlaceP">Want to optimise where your coaches are placed? GafferBoard looks at the coaching staff you actually have and suggests the setup that gives your players the best possible training.</p>
+            </div>
+            <figure class="frame">
+              <button class="zoom" type="button" data-i18n-aria="zoomTr3" aria-label="Enlarge: Coach placement"><img src="images/training-coach-placement.png" loading="lazy" data-i18n-alt="trCoachPlaceAlt" alt="GafferBoard coach placement: recommended staff per coaching category, with your current assignments"></button>
+            </figure>
+          </div>
+
+          <div class="row flip">
+            <div class="text">
+              <h4 class="sub" data-i18n="clubCoachH">Coach Calculator</h4>
+              <p data-i18n="clubCoachP">Not sure which coach to hire? The Coach Calculator scores your candidates for you. It has a learning function too — the more information you give it, the better its suggestions get over time.</p>
+            </div>
+            <figure class="frame">
+              <button class="zoom" type="button" data-i18n-aria="zoomCoach" aria-label="Enlarge: Coach calculator"><img src="images/coach-calculator.png" loading="lazy" data-i18n-alt="clubCoachAlt" alt="GafferBoard Coach Calculator: category scores per coach and recommended coaching staff assignments"></button>
+            </figure>
+          </div>
+        </div>
+      </div>
+
+      <!-- AI & Sporting Director: two screenshots (squad advice + replacement matching), plus the new intro conversation. -->
+      <div class="tabpanel" data-tabpanel="ai">
+        <div class="group">
+          <div class="row">
+            <div class="text">
+              <h3 data-i18n="sd0h">AI &amp; Sporting Director</h3>
+              <h4 class="sub" data-i18n="aiConvoH">Get to know your AstMan and DoF first</h4>
+              <p data-i18n="aiConvoP">Before the advice starts, have a short conversation with your Assistant Manager and Director of Football about what matters most to you — age profile, playing style, financial caution, how bold to be in the market. Their suggestions are then shaped around that from day one.</p>
+            </div>
+            <figure class="frame">
+              <button class="zoom" type="button" data-i18n-aria="zoomConvo" aria-label="Enlarge: Conversation window with AstMan and DoF"><img src="images/astman-dof-conversation.png" loading="lazy" data-i18n-alt="aiConvoAlt" alt="GafferBoard welcome meeting: your Assistant Manager introduces himself and invites you to a chat at the office"></button>
+            </figure>
+          </div>
+
+          <div class="row flip">
+            <div class="text">
+              <h4 class="sub" data-i18n="sdAh">Live squad advice and building priorities</h4>
+              <p data-i18n="sdA1">Get an objective second opinion before you commit to a transfer window. The Sporting Director evaluates every unit in your squad and automatically flags risks, from expiring contracts and outgoing players missing a replacement to squad strengths and overall age profile.</p>
+              <p data-i18n="sdA2">Need a full written breakdown? Deep AI reports are coming soon.</p>
+            </div>
+            <figure class="frame">
+              <button class="zoom" type="button" data-i18n-aria="zoomSD1" aria-label="Enlarge: Sporting Director squad advice"><img src="images/SportingDirectorAdvise.png" loading="lazy" data-i18n-alt="sdAalt" alt="Sporting Director live analysis for FM27 showing unit ratings, contract warnings, sales plan gaps and shortlist suggestions"></button>
+            </figure>
+          </div>
+
+          <div class="row">
+            <div class="text">
+              <h4 class="sub" data-i18n="sdBh">Smart recommendations for signings and replacements</h4>
+              <p data-i18n="sdB1">When a player is marked for sale or nearing the end of a contract, the Sporting Director ranks the best replacements from your shortlist with a clear match score and one-click target picking.</p>
+              <p data-i18n="sdB2">Use automatic scoring or weight your own recruitment priorities, including your assistant manager’s current ability and potential ratings, age range, price and wages, expiring contracts, homegrown status, form, injury risk and preferred foot.</p>
+            </div>
+            <!-- File name has an ampersand: images/SportingDirector&transfers.png. It is written as %26 in the address. -->
+            <figure class="frame">
+              <button class="zoom" type="button" data-i18n-aria="zoomSD2" aria-label="Enlarge: Sporting Director transfer replacements"><img src="images/SportingDirector%26transfers.png" loading="lazy" data-i18n-alt="sdBalt" alt="Sporting Director top replacement matches ranked by custom recruitment priorities"></button>
+            </figure>
+          </div>
+        </div>
+      </div>
+
+      <div class="tabpanel" data-tabpanel="recruit">
+        <div class="row">
+          <div class="text">
+            <h3 data-i18n="r6h">Transfer Overview</h3>
+            <p data-i18n="r6p0">The Recruitment hub gathers the Director of Football's overview, contracts &amp; wages, squad development and transfer windows in one place.</p>
+            <p data-i18n="r6p1">Track completed and planned transfers, transfer window by transfer window.</p>
+            <p data-i18n="r6p2">Your budget is pulled directly from your save, so every plan is checked against your real club finances.</p>
+          </div>
+          <figure class="frame">
+            <button class="zoom" type="button" data-i18n-aria="zoom6" aria-label="Enlarge: Transfer overview"><img src="images/Transferoverview.png" loading="lazy" data-i18n-alt="r6alt" alt="FM27 transfer planner overview of completed and planned transfers with the budget from your save"></button>
           </figure>
         </div>
 
         <div class="row flip">
           <div class="text">
-            <h4 class="sub" data-i18n="uBh">Plan transfers and successors</h4>
-            <p data-i18n="uB1">Switch to the squad building view and see every position as a row: who is in the squad now, who is out on loan, who you plan to sell and in which transfer window. Organise players into:</p>
+            <h4 class="sub" data-i18n="recSquadPlanH">Squad building, buys and sales</h4>
+            <p data-i18n="recSquadPlanP">Plan the whole squad at once: who to keep, loan, sell or buy for every position, with planned replacements picked straight from your shortlist and the Director of Football's badge on the ones he has flagged.</p>
             <ul class="tags">
               <li data-i18n="tKeep">Keep</li>
               <li data-i18n="tLoan">Loan</li>
@@ -284,73 +493,65 @@
               <li data-i18n="tSell">Sell</li>
               <li data-i18n="tBuyRep">Buy / Replace</li>
             </ul>
-            <p data-i18n="uB2">Filter your shortlist by real FM27 position familiarity (Natural, Accomplished and below), sort by unlimited multi-level priority rules, and see market value right beside star ratings. Pick successors from your shortlist or academy and map out how your squad evolves season by season.</p>
+            <p data-i18n="recSquadPlanP2">Filter your shortlist by real FM27 position familiarity (Natural, Accomplished and below), sort by unlimited multi-level priority rules, and see market value right beside star ratings. Pick successors from your shortlist or academy and map out how your squad evolves season by season.</p>
           </div>
-          <!-- File name has an ampersand: images/Squad&transfers.png. It is written as %26 in the address. -->
           <figure class="frame">
-            <button class="zoom" type="button" data-i18n-aria="zoomU2" aria-label="Enlarge: Squad and transfers"><img src="images/Squad%26transfers.png" loading="lazy" data-i18n-alt="uBalt" alt="FM27 squad building view with players per position, shortlists and planned transfers"></button>
+            <button class="zoom" type="button" data-i18n-aria="zoomRecSquadPlan" aria-label="Enlarge: Squad building, buys and sales"><img src="images/recruitment-squadplanning.png" loading="lazy" data-i18n-alt="recSquadPlanAlt" alt="GafferBoard Squad planning: buys and sales per position, with planned replacements and sale values"></button>
           </figure>
         </div>
-      </div>
 
-      <!-- AI & Sporting Director: two screenshots (squad advice + replacement matching). -->
-      <div class="group">
         <div class="row">
           <div class="text">
-            <h3 data-i18n="sd0h">AI &amp; Sporting Director</h3>
-            <h4 class="sub" data-i18n="sdAh">Live squad advice and building priorities</h4>
-            <p data-i18n="sdA1">Get an objective second opinion before you commit to a transfer window. The Sporting Director evaluates every unit in your squad and automatically flags risks, from expiring contracts and outgoing players missing a replacement to squad strengths and overall age profile.</p>
-            <p data-i18n="sdA2">Need a full written breakdown? Run an optional Deep AI report using your own Google Gemini, OpenAI or Anthropic Claude key — or a local Ollama model directly on your PC.</p>
+            <h4 class="sub" data-i18n="recSuccessionH">Position coverage and succession</h4>
+            <p data-i18n="recSuccessionP">See every position's depth at a glance, who is ready to step up from the academy, and which contracts and succession risks are coming over the next few seasons.</p>
           </div>
           <figure class="frame">
-            <button class="zoom" type="button" data-i18n-aria="zoomSD1" aria-label="Enlarge: Sporting Director squad advice"><img src="images/SportingDirectorAdvise.png" loading="lazy" data-i18n-alt="sdAalt" alt="AI Sporting Director live analysis for FM27 showing unit ratings, contract warnings, sales plan gaps and shortlist suggestions"></button>
-          </figure>
-        </div>
-
-        <div class="row flip">
-          <div class="text">
-            <h4 class="sub" data-i18n="sdBh">Smart recommendations for signings and replacements</h4>
-            <p data-i18n="sdB1">When a player is marked for sale or nearing the end of a contract, the Sporting Director ranks the best replacements from your shortlist with a clear match score and one-click target picking.</p>
-            <p data-i18n="sdB2">Use automatic scoring or weight your own recruitment priorities, including your assistant manager’s current ability and potential ratings, age range, price and wages, expiring contracts, homegrown status, form, injury risk and preferred foot.</p>
-          </div>
-          <!-- File name has an ampersand: images/SportingDirector&transfers.png. It is written as %26 in the address. -->
-          <figure class="frame">
-            <button class="zoom" type="button" data-i18n-aria="zoomSD2" aria-label="Enlarge: Sporting Director transfer replacements"><img src="images/SportingDirector%26transfers.png" loading="lazy" data-i18n-alt="sdBalt" alt="Sporting Director top replacement matches ranked by custom recruitment priorities"></button>
+            <button class="zoom" type="button" data-i18n-aria="zoomRecSuccession" aria-label="Enlarge: Position coverage and succession"><img src="images/recruitment-succession.png" loading="lazy" data-i18n-alt="recSuccessionAlt" alt="GafferBoard position coverage and succession: depth per position, youth readiness and contract risk alerts by season"></button>
           </figure>
         </div>
       </div>
 
-      <div class="row">
-        <div class="text">
-          <h3 data-i18n="r6h">Transfer Overview</h3>
-          <p data-i18n="r6p1">Track completed and planned transfers, transfer window by transfer window.</p>
-          <p data-i18n="r6p2">Your budget is pulled directly from your save, so every plan is checked against your real club finances.</p>
+      <div class="tabpanel" data-tabpanel="club">
+        <div class="group">
+          <div class="row solo">
+            <div class="text">
+              <h3 data-i18n="r3h">Analyse Your Club</h3>
+              <p data-i18n="r3p1">Understand where your squad is strong and where future problems may be developing.</p>
+              <p data-i18n="r3p2">Review squad quality, potential, age profile, contract situations, homegrown status (HGN/HGC registration rules) and position strength before you make important decisions.</p>
+            </div>
+          </div>
+
+          <div class="row">
+            <div class="text">
+              <h4 class="sub" data-i18n="clubRespH">Responsibilities, set up for you</h4>
+              <p data-i18n="clubRespP">Tired of configuring club and staff responsibilities yourself? GafferBoard suggests an optimal responsibilities setup — click through it, save, and forget about it.</p>
+            </div>
+            <figure class="frame">
+              <button class="zoom" type="button" data-i18n-aria="zoomResp" aria-label="Enlarge: Responsibilities setup"><img src="images/club-responsibilities.png" loading="lazy" data-i18n-alt="clubRespAlt" alt="GafferBoard recommended staff per responsibility: team selection, recruitment, coaching courses and contract renewals"></button>
+            </figure>
+          </div>
+
+          <div class="row flip">
+            <div class="text">
+              <h3 data-i18n="r7h">Manager &amp; Club Profile</h3>
+              <p data-i18n="r7p1">Follow your own development as a manager over time. GafferBoard records a baseline of your coaching and mental attributes from your FM27 save, so you can track how you progress season by season.</p>
+              <p data-i18n="r7p2">Review club finances and key backroom staff in one view, switch between active managers in multi-manager saves, and set your manager philosophy and traits to tailor the Sporting Director to your style.</p>
+            </div>
+            <figure class="frame">
+              <button class="zoom" type="button" data-i18n-aria="zoom7" aria-label="Enlarge: Manager and club profile"><img src="images/managerprofile.png" loading="lazy" data-i18n-alt="r7alt" alt="Manager and club profile with the club vision, Director of Football and Assistant Manager settings, and manager attributes"></button>
+            </figure>
+          </div>
         </div>
-        <figure class="frame">
-          <button class="zoom" type="button" data-i18n-aria="zoom6" aria-label="Enlarge: Transfer overview"><img src="images/Transferoverview.png" loading="lazy" data-i18n-alt="r6alt" alt="FM27 transfer planner overview of completed and planned transfers with the budget from your save"></button>
-        </figure>
       </div>
 
-      <div class="row flip">
-        <div class="text">
-          <h3 data-i18n="r3h">Analyse Your Club</h3>
-          <p data-i18n="r3p1">Understand where your squad is strong and where future problems may be developing.</p>
-          <p data-i18n="r3p2">Review squad quality, potential, age profile, contract situations, homegrown status (HGN/HGC registration rules) and position strength before you make important decisions.</p>
-        </div>
-        <figure class="frame">
-          <button class="zoom" type="button" data-i18n-aria="zoom3" aria-label="Enlarge: Analyse your club"><img src="images/analysis.png" loading="lazy" data-i18n-alt="r3alt" alt="FM27 squad analysis with age distribution, strength by unit and contract expiries"></button>
-        </figure>
-      </div>
-
-      <div class="row">
-        <div class="text">
-          <h3 data-i18n="r7h">Manager &amp; Club Profile</h3>
-          <p data-i18n="r7p1">Follow your own development as a manager over time. GafferBoard records a baseline of your coaching and mental attributes from your FM27 save, so you can track how you progress season by season.</p>
-          <p data-i18n="r7p2">Review club finances and key backroom staff in one view, switch between active managers in multi-manager saves, and set your manager philosophy and traits to tailor the Deep AI Sporting Director to your style.</p>
-        </div>
-        <figure class="frame">
-          <button class="zoom" type="button" data-i18n-aria="zoom7" aria-label="Enlarge: Manager and club profile"><img src="images/managerprofile.png" loading="lazy" data-i18n-alt="r7alt" alt="Manager and club profile with coaching attributes, baseline tracking, club finances, key backroom staff and manager philosophy traits"></button>
-        </figure>
+      <div class="tabbar tabbar-bottom" role="tablist" aria-label="GafferBoard features">
+        <button type="button" role="tab" data-tab="import" aria-selected="false" data-i18n="tabImport">Import</button>
+        <button type="button" role="tab" data-tab="squad" aria-selected="false" data-i18n="tabSquad">Squad &amp; Analysis</button>
+        <button type="button" role="tab" data-tab="tactics" aria-selected="false" data-i18n="tabTactics">Tactics &amp; Match Prep</button>
+        <button type="button" role="tab" data-tab="training" aria-selected="false" data-i18n="tabTraining">Training</button>
+        <button type="button" role="tab" data-tab="ai" aria-selected="false" data-i18n="tabAi">AI &amp; Sporting Director</button>
+        <button type="button" role="tab" data-tab="recruit" aria-selected="false" data-i18n="tabRecruit">Recruitment &amp; Transfers</button>
+        <button type="button" role="tab" data-tab="club" aria-selected="false" data-i18n="tabClub">Club &amp; Profile</button>
       </div>
     </div>
   </section>
@@ -358,20 +559,30 @@
   <section id="download">
     <div class="wrap">
       <div class="panel centre download-panel">
-        <p class="release-badge" data-i18n="vBadge">Latest release: v1.2 · Windows 10/11 · 5 Languages</p>
+        <p class="release-badge" data-i18n="vBadge">Latest release: v2.0 · Windows 10/11 · 9 Languages</p>
         <h2 data-i18n="dlH2">Ready to build your future squad?</h2>
         <p data-i18n="dlP">Download GafferBoard today.</p>
         <p class="proof" data-i18n="proof2">No registration required. No advertisements. No subscriptions.</p>
         <!-- The download link is set in script.js (DOWNLOAD_URL). All buttons marked data-download use it. -->
-        <a class="btn big" href="#download" data-download data-i18n="dlLatest">Download Latest Release (v1.2)</a>
+        <a class="btn big" href="#download" data-download data-i18n="dlLatest">Download Latest Release (v2.0)</a>
         <div class="whats-new">
-          <h3 data-i18n="wnH3">New in v1.2</h3>
+          <h3 data-i18n="wnH3">New in v2.0</h3>
           <ul class="whats-new-list">
-            <li data-i18n="wn1"><strong>Safer auto-reload:</strong> Follows only your linked savegame, never another career in the same folder.</li>
-            <li data-i18n="wn2"><strong>Profiles never overwritten:</strong> Save asks before overwriting an existing profile, and two clubs in the same save get separate profiles.</li>
-            <li data-i18n="wn3"><strong>Confirmed signings kept on reload:</strong> Your plan stays intact when you reload the save, and unfinished sales are automatically removed.</li>
-            <li data-i18n="wn4"><strong>Past Transfers on page 3:</strong> View your completed transfers from finished windows, and pick shortlisted replacements directly when selling.</li>
+            <li data-i18n="wn1"><strong>Tactics &amp; Match Prep:</strong> Assistant Manager profile, injury risk, positions vs. the league, team match stats and form over time, a weekly report and opponent scouting for your next match.</li>
+            <li data-i18n="wn2"><strong>Training suggestions:</strong> GafferBoard proposes a weekly training schedule based on data-driven research, so you don't have to plan it from scratch every week.</li>
+            <li data-i18n="wn3"><strong>Optimised mentoring and responsibilities:</strong> Tired of your assistant manager constantly asking about mentor groups? Let GafferBoard suggest an optimised mentoring setup, and an optimal club responsibilities layout you can click through, save, and forget.</li>
+            <li data-i18n="wn4"><strong>Coach placement and Coach Calculator:</strong> GafferBoard looks at the coaches you have and suggests the best placement for the sharpest possible training. Unsure which coach to hire? The Coach Calculator scores candidates for you, and it keeps learning: the more information you feed it, the better its suggestions get.</li>
+            <li data-i18n="wn5"><strong>Get to know your AstMan and DoF:</strong> Start with a short conversation to tell your Assistant Manager and Director of Football what matters most to you, so their advice fits the way you manage.</li>
+            <li data-i18n="wn6"><strong>9 languages:</strong> English, Norwegian, German, French, Spanish, Polish, Italian, Portuguese and Turkish.</li>
           </ul>
+        </div>
+        <div class="whats-new">
+          <h3 data-i18n="sumH">Checksums and VirusTotal</h3>
+          <ul class="whats-new-list">
+            <li><strong>GafferBoard-v2.0-win64.exe</strong><br>SHA-256: <code style="word-break:break-all">77fa7cccaf6483761e406aca921bb8876330db8a47d78a359af7be19ceb860d3</code><br><a href="https://www.virustotal.com/gui/file/77fa7cccaf6483761e406aca921bb8876330db8a47d78a359af7be19ceb860d3" target="_blank" rel="noopener noreferrer">VirusTotal: 3/64</a></li>
+            <li><strong>GafferBoard-v2.0-win64-portable.zip</strong><br>SHA-256: <code style="word-break:break-all">1ef79068bfa802e4cd908c8aa9a3a732baca01fbe44e8ba7912af7210343f4d3</code><br><a href="https://www.virustotal.com/gui/file/1ef79068bfa802e4cd908c8aa9a3a732baca01fbe44e8ba7912af7210343f4d3" target="_blank" rel="noopener noreferrer">VirusTotal: 0/66</a></li>
+          </ul>
+          <p data-i18n="sumP">The detections on the .exe (APEX, Bkav and Microsoft) are automated guesses that self-extracting programs often get; we believe they are false positives. The portable ZIP has none, so choose it if your antivirus objects.</p>
         </div>
       </div>
     </div>
@@ -392,7 +603,7 @@
             </details>
             <details>
               <summary data-i18n="qLangUpd">Which languages are supported, and how do updates work?</summary>
-              <p data-i18n="aLangUpd">GafferBoard supports 5 languages: English, Norwegian, German, French and Polish. From v1.1 onward, a built-in auto-updater checks GitHub Releases anonymously and lets you update in one click with automatic SHA-256 verification.</p>
+              <p data-i18n="aLangUpd">GafferBoard supports 9 languages: English, Norwegian, German, French, Spanish, Polish, Italian, Portuguese and Turkish. From v1.1 onward, a built-in auto-updater checks GitHub Releases anonymously and lets you update in one click with automatic SHA-256 verification.</p>
             </details>
             <details>
               <summary data-i18n="q2">Does it modify my save?</summary>
@@ -414,7 +625,7 @@
         </details>
 
         <details class="faq-cat" name="faq-group">
-          <summary><span data-i18n="faqCat2">Features &amp; Squad Planning</span><span class="faq-count">3</span></summary>
+          <summary><span data-i18n="faqCat2">Features &amp; Squad Planning</span><span class="faq-count">5</span></summary>
           <div class="faq-cat-body">
             <details>
               <summary data-i18n="q3">Can I use it only for squad depth planning?</summary>
@@ -428,6 +639,14 @@
               <summary data-i18n="qBudget">How do transfer budgets and HGN/HGC registration rules work?</summary>
               <p data-i18n="aBudget">Club finances and transfer budgets are read directly from your FM27 save, while contract warnings and homegrown (HGN/HGC) squad registration rules update as you plan each window.</p>
             </details>
+            <details>
+              <summary data-i18n="qTacTrain">Does GafferBoard help with tactics, training and match preparation, not just transfers?</summary>
+              <p data-i18n="aTacTrain">Yes. Tactics &amp; Match Prep covers your Assistant Manager profile, injury risk, positions vs. the league, team match stats and form over time, a weekly report and opponent scouting. Training suggests a weekly schedule, optimised mentoring and coach placement, based on data-driven research, plus a Coach Calculator with a learning function. The Pre-Match Game Plan and AI reports are coming soon.</p>
+            </details>
+            <details>
+              <summary data-i18n="qComing">What is still coming soon?</summary>
+              <p data-i18n="aComing">The Pre-Match Game Plan — concrete tactical and lineup suggestions against your next opponent — AI reports and the All-Knowing insight mode are coming soon. Everything else in Tactics, Training, Weekly Report and Pre-Match Opponent info is available now.</p>
+            </details>
           </div>
         </details>
 
@@ -436,11 +655,11 @@
           <div class="faq-cat-body">
             <details>
               <summary data-i18n="q4">Do I need the AI features?</summary>
-              <p data-i18n="a4">No. The built-in Live Sporting Director analysis and replacement matching work locally without any AI setup. The written Deep AI report is optional and supports Google Gemini, OpenAI or Anthropic Claude with your own key, or a local Ollama model that stays on your PC.</p>
+              <p data-i18n="a4">No. The built-in Live Sporting Director analysis and replacement matching work locally without any AI. A written Deep AI report is coming soon.</p>
             </details>
             <details>
               <summary data-i18n="qAiDiff">What is the difference between Live Sporting Director and Deep AI?</summary>
-              <p data-i18n="aAiDiff">Live Sporting Director runs automatically inside the app to flag contract warnings, missing replacements, unit ratings and ranked shortlist matches. Deep AI uses an LLM (Gemini, OpenAI, Claude or local Ollama) to write a full squad report tailored to your manager philosophy and traits.</p>
+              <p data-i18n="aAiDiff">Live Sporting Director runs automatically inside the app to flag contract warnings, missing replacements, unit ratings and ranked shortlist matches. Deep AI uses an LLM (Gemini, OpenAI, Claude or local Ollama) to write a full squad report. It is coming soon and not available in this version.</p>
             </details>
           </div>
         </details>
@@ -454,7 +673,7 @@
             </details>
             <details>
               <summary data-i18n="q5">What data does the app collect?</summary>
-              <p data-i18n="a5">None. GafferBoard runs 100% locally on your PC with zero tracking or telemetry. It only makes an anonymous check against GitHub Releases for app updates (sending no personal or save data), and only sends data to an AI provider if you choose to run an optional Deep AI report.</p>
+              <p data-i18n="a5">Nothing leaves your PC unless you choose to share it. GafferBoard runs 100% locally with no tracking, no ads and no account. It makes an anonymous check against GitHub Releases for app updates (no personal or save data), sends nothing to any AI service in this version, and only sends anonymous usage counts if you explicitly say yes (off by default, can be switched off any time, never includes save files, club or player names or personal data).</p>
             </details>
             <details>
               <summary data-i18n="q6">Is it official?</summary>
