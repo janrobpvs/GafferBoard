@@ -1,12 +1,12 @@
 {
-    "version": "2.0",
-    "releasedAt": "2026-12-24",
-    "releaseUrl": "https://github.com/janrobpvs/GafferBoard/releases/tag/v2.0",
-    "exeUrl": "https://github.com/janrobpvs/GafferBoard/releases/download/v2.0/GafferBoard-v2.0-win64.exe",
-    "exeSha256": "77fa7cccaf6483761e406aca921bb8876330db8a47d78a359af7be19ceb860d3",
-    "portableZipUrl": "https://github.com/janrobpvs/GafferBoard/releases/download/v2.0/GafferBoard-v2.0-win64-portable.zip",
-    "portableZipSha256": "1ef79068bfa802e4cd908c8aa9a3a732baca01fbe44e8ba7912af7210343f4d3",
-    "notes": "GafferBoard v2.0 for Windows 10/11 (64-bit)",
-    "exeVirusTotalUrl": "https://www.virustotal.com/gui/file/77fa7cccaf6483761e406aca921bb8876330db8a47d78a359af7be19ceb860d3",
-    "portableZipVirusTotalUrl": "https://www.virustotal.com/gui/file/1ef79068bfa802e4cd908c8aa9a3a732baca01fbe44e8ba7912af7210343f4d3"
+    "version": "2.1",
+    "releasedAt": "2026-12-26",
+    "releaseUrl": "https://github.com/janrobpvs/GafferBoard/releases/tag/v2.1",
+    "exeUrl": "https://github.com/janrobpvs/GafferBoard/releases/download/v2.1/GafferBoard-v2.1-win64.exe",
+    "exeSha256": "044bf927710f742b6adf546b458787dfe661797799991a9d80f63bb6ee9dd0a4",
+    "portableZipUrl": "https://github.com/janrobpvs/GafferBoard/releases/download/v2.1/GafferBoard-v2.1-win64-portable.zip",
+    "portableZipSha256": "d129fd8b0f6f1d44839cc9292529ccdf83b9d2dde0a80b0086dd8df9fe8257c2",
+    "notes": "GafferBoard v2.1 for Windows 10/11 (64-bit)",
+    "exeVirusTotalUrl": "https://www.virustotal.com/gui/file/044bf927710f742b6adf546b458787dfe661797799991a9d80f63bb6ee9dd0a4",
+    "portableZipVirusTotalUrl": "https://www.virustotal.com/gui/file/d129fd8b0f6f1d44839cc9292529ccdf83b9d2dde0a80b0086dd8df9fe8257c2"
 }

@@ -1,4 +1,4 @@
-// GafferBoard website V2.1 (English + Norwegian, updated for GafferBoard v2.0)
+// GafferBoard website V2.1 (English + Norwegian, updated for GafferBoard v2.1)
 (function () {
   'use strict';
 
@@ -8,7 +8,7 @@
   //    VIRUSTOTAL_URL example: 'https://www.virustotal.com/gui/file/...'
   // ============================================================
   var DOWNLOAD_URL = 'https://github.com/janrobpvs/GafferBoard/releases/latest';
-  var VIRUSTOTAL_URL = 'https://www.virustotal.com/gui/file/77fa7cccaf6483761e406aca921bb8876330db8a47d78a359af7be19ceb860d3';
+  var VIRUSTOTAL_URL = 'https://www.virustotal.com/gui/file/044bf927710f742b6adf546b458787dfe661797799991a9d80f63bb6ee9dd0a4';
   var ISSUES_URL = 'https://github.com/janrobpvs/GafferBoard/issues';
 
   // ============================================================
@@ -22,7 +22,7 @@
   // ============================================================
   var NO = {
     brandSub: 'Strategisk stall- og overgangsplanlegger for Football Manager 27',
-    navFeatures: 'Funksjoner', navHow: 'Slik fungerer det', navDownload: 'Last ned', navFaq: 'Spørsmål', navSupport: 'Support',
+    navFeatures: 'Funksjoner', navHow: 'Slik fungerer det', navDownload: 'Last ned', navFaq: 'Spørsmål', navGuide: 'Hjelp', navSupport: 'Support',
     menu: 'Meny',
     h1: 'Styr stallen din.<br>Mester hele sesongen.',
     tagline: 'Stallplanlegging, taktikk, trening og overganger — alt i ett gratis verktøy.',
@@ -41,16 +41,17 @@
     why3h: 'Planlegg tre sesonger frem', why3p: 'Kartlegg A-lag, U21 og U18 på tvers av tre taktikker og de neste tre sesongene – ikke bare hvor stallen står i dag.',
     why4h: 'Helt gratis, alltid', why4p: 'Ingen abonnement, ingen Premium-nivå, og ingenting å donere for å låse opp funksjoner. Ingen reklame, ingen konto, ingen sporing.',
 
-    vBadge: 'Siste versjon: v2.0 · Windows 10/11 · 9 språk',
-    wnH3: 'Nytt i v2.0',
-    wn1: '<strong>Taktikk og kampforberedelse:</strong> AstMan-profil, skaderisiko, posisjoner mot ligaen, lagstatistikk og formkurve over tid, ukentlig rapport og motstanderscouting til neste kamp.',
-    wn2: '<strong>Treningsforslag:</strong> GafferBoard foreslår en ukentlig treningsplan basert på datadrevet forskning, så du slipper å bygge den fra bunnen hver uke.',
-    wn3: '<strong>Optimalisert mentoring og ansvarsfordeling:</strong> Lei av at assistenttreneren stadig spør om mentorgrupper? La GafferBoard foreslå et optimalisert mentoroppsett, og et optimalt ansvarsoppsett for klubben du bare klikker deg gjennom, lagrer og glemmer.',
-    wn4: '<strong>Treneroppsett og Coach Calculator:</strong> GafferBoard ser på trenerne du har og foreslår den beste plasseringen for best mulig trening. Usikker på hvilken trener du bør ansette? Coach Calculator vurderer kandidatene for deg, og den har en lærende funksjon – jo mer informasjon du gir den, jo bedre blir forslagene.',
-    wn5: '<strong>Bli kjent med din AstMan og DOF:</strong> Start med en kort samtale der du forteller assistenttreneren og sportsdirektøren hva som er viktigst for deg, slik at rådene deres passer din måte å styre klubben på.',
-    wn6: '<strong>9 språk:</strong> Engelsk, norsk, tysk, fransk, spansk, polsk, italiensk, portugisisk og tyrkisk.',
+    vBadge: 'Siste versjon: v2.1 · Windows 10/11 · 9 språk',
+    wnH3: 'Nytt i v2.1',
+    wn1: '<strong>Stalldybde:</strong> en ny side som plasserer spillerne på banen der de passer best, med de 1–3 beste posisjonene deres, og sender resultatet til lagoppstillingen.',
+    wn2: '<strong>Rollepassform:</strong> FM27s egne nøkkel- og ønskede egenskaper for hver rolle, med og uten ball, eller dine egne vekter.',
+    wn3: '<strong>En mer rettferdig poengsum:</strong> rolleegenskaper kombinert med spillerens nivå, målt mot laget ditt eller ligaen du velger.',
+    wn4: '<strong>Mer fra savet:</strong> roller med og uten ball, keeperegenskaper, treningsintensitet, kontraktsklausuler og sponsoravtaler.',
+    wn5: '<strong>Kampforberedelse og analyse:</strong> motstanderens formasjon leses fra de siste kampene deres, og spilleranalysen viser statistikk og egenskaper side om side.',
+    wn6: '<strong>GBpedia:</strong> hjelp til hver side, ett klikk fra toppmenyen (på engelsk).',
     sumH: 'Sjekksummer og VirusTotal',
-    sumP: 'Treffene på .exe-filen (APEX, Bkav og Microsoft) er automatiske gjetninger som selvutpakkende programmer ofte får; vi mener de er falske. Portable ZIP har ingen treff, så velg den hvis antivirusprogrammet ditt reagerer.',
+    sumP: 'Treffene på .exe-filen (APEX, Bkav og Microsoft) er automatiske gjetninger som selvutpakkende programmer ofte får; vi mener de er falske. Portable ZIP har ingen treff, så vi anbefaler den.',
+    dlRec: 'Vi anbefaler portable ZIP: pakk ut og start GafferBoard.exe. Antivirusprogrammer reagerer sjeldnere på den enn på den ene .exe-filen.',
 
     howH2: 'Slik fungerer GafferBoard',
     howIntro: 'Fra savet ditt til en plan du kan følge – taktikk, trening og overganger på ett sted.',
@@ -172,7 +173,7 @@
     dlH2: 'Klar til å bygge fremtidens stall?',
     dlP: 'Last ned GafferBoard i dag.',
     proof2: 'Ingen registrering. Ingen reklame. Ingen abonnement.',
-    dlLatest: 'Last ned siste versjon (v2.0)',
+    dlLatest: 'Last ned siste versjon (v2.1)',
 
     faqH2: 'Spørsmål',
     faqCat1: 'Kom i gang og kompatibilitet',
