@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GBpedia - GafferBoard help</title>
+<link rel="icon" href="../images/gb-logo.png">
+<style>
+:root{color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:#0b0d14;color:#cbd5e1;font:15px/1.6 'Segoe UI',system-ui,sans-serif}
+header{position:sticky;top:0;z-index:2;display:flex;gap:.6rem;align-items:center;padding:.6rem 1rem;background:linear-gradient(90deg,#7a0f1e,#4a0a14);color:#fff}
+header img{width:32px;height:32px;border-radius:6px}
+header b{font-size:1.1rem}
+.layout{display:flex;align-items:flex-start}
+nav{position:sticky;top:52px;width:16rem;flex:none;max-height:calc(100vh - 52px);overflow:auto;background:#10121f;padding:.5rem 0}
+nav h3{margin:.6rem 0 .1rem;padding:0 1rem;font-size:.7rem;text-transform:uppercase;letter-spacing:.08em;color:#94a3b8}
+nav a{display:block;padding:.15rem 1rem .15rem 1.4rem;color:#cbd5e1;text-decoration:none;border-left:2px solid transparent;font-size:.85rem}
+nav a:hover{color:#fff}
+nav a.on{color:#fff;background:#1e293b;border-color:#fff;font-weight:600}
+main{flex:1;min-width:0;max-width:62rem;padding:1rem 1.5rem 2rem}
+article{display:none}
+article.on{display:block}
+h2{margin:0;color:#fff;font-size:1.35rem}
+.badge{font-size:.7rem;font-weight:700;color:#6ee7b7;border:1px solid #10b98180;border-radius:99px;padding:.05rem .5rem;margin-left:.5rem;vertical-align:middle}
+b{color:#fff}
+.tip{border:1px solid #f59e0b66;background:#451a0340;color:#fef3c7;border-radius:6px;padding:.5rem .8rem}
+figure{margin:1.2rem 0 0}
+figure img{max-width:100%;height:auto;border:1px solid #334155;border-radius:6px}
+figcaption{font-size:.75rem;color:#94a3b8}
+footer{display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between;padding:.8rem 1rem;background:#10121f;font-size:.8rem;color:#94a3b8}
+footer a{color:#67e8f9}
+@media (max-width:760px){.layout{display:block}nav{position:static;width:auto;max-height:16rem}}
+</style>
+</head>
+<body>
+<header><img src="../images/gb-logo.png" alt="GafferBoard"><b>GBpedia</b><span>GafferBoard help</span></header>
+<div class="layout">
+<nav>
+<h3>Portal</h3>
+<a href="#club-manager">Manager &amp; advice profile</a>
+<h3>Squad</h3>
+<a href="#club-overview">Overview &mdash; Squad key figures</a>
+<h3>Tactics</h3>
+<a href="#mp-tactics">Overview</a>
+<a href="#sq-lineup">Lineup</a>
+<a href="#mp-depth">Squad depth</a>
+<a href="#mp-squad">Player analysis</a>
+<a href="#mp-weekly">Weekly Report</a>
+<a href="#mp-prematch">Pre-Match &mdash; Opponent info</a>
+<a href="#mp-prematch-plan">Pre-Match &mdash; Game plan</a>
+<a href="#mp-live">Match</a>
+<h3>Recruitment</h3>
+<a href="#an-office">DOF overview</a>
+<a href="#an-contracts">Contracts &amp; wages</a>
+<a href="#an-succession">Squad development</a>
+<a href="#sq-planning">Squad planning (transfers)</a>
+<a href="#an-windows">Transfer Windows</a>
+<h3>Training</h3>
+<a href="#mp-training">Weekly training plan</a>
+<a href="#tr-personal">Individual training</a>
+<a href="#mp-dev">Development &mdash; mentoring groups</a>
+<h3>Club</h3>
+<a href="#club-staff-a">First team / U21 / U18 staff</a>
+<a href="#club-coachcalc">Coach calculator</a>
+<a href="#club-resp">Responsibilities</a>
+<a href="#club-finance">Club finance</a>
+</nav>
+<main>
+<article data-id="club-manager"><h2>Manager &amp; advice profile<span class="badge">v2.1</span></h2>
+<p>Your manager's own profile, and the dial that decides how much weight each advisor gets in the tips you see across GafferBoard.</p><ul>
+<li>The <b>advice weighting</b> slider: how much Club, Manager, Director of Football and Assistant Manager each shape the suggestions you get elsewhere in the app.</li>
+<li><b>Club Vision</b>: a set of preset chips (transfer style, youth policy, economy, and more) you pick yourself to describe your club's footballing identity &mdash; it's explicitly marked Manual, since FM27 doesn't store this, and it's separate from the <b>Board objectives in your save</b> list just below it, which is read straight from the save and does come from FM27 (season targets like winning the league or qualifying for Europe).</li>
+<li>The <b>Director of Football</b> and <b>Assistant Manager</b> preferences from FM27 are shown as tags and locked &mdash; reload your savegame once to fetch all 14 staff preferences. The DOF&rsquo;s transfer, contract, succession and wage limits below them are yours to set.</li>
+<li><b>IP/OOP Role Fit</b>: the same positions and roles as your current tactic and Player analysis (or every position, if you prefer) &mdash; Ctrl+click to select several roles or positions and change their attribute weights together instead of one at a time. A <b>Best fit in the squad</b> list below shows the actual attributes behind each player's number for that role, colour-coded strong or weak, and updates the moment you change a weight. A separate <b>Match day fit</b> figure goes further still: it takes the same weights but scales Agility, Balance and Acceleration down by whichever is lower, Condition or Match Sharpness &mdash; GafferBoard's own adjustment for whether a player is actually fit to play that role right now, not just suited to it on paper.</li>
+<li><b>Squad rotation settings</b>: a row per situation (e.g. against weaker opponents, a congested week), each set as how much you rotate the line-up, the bench and the goalkeeper specifically &mdash; a <b>Best U-team players</b> toggle for whether your best young squad players count as bench options, and a <b>GK on the bench / GK rests</b> choice for whether rotation ever means the backup actually starts. A <b>Learn from played matches</b> switch turns the manual settings into a check on your real line-ups instead: once there are at least two matches of a given situation, your actual pattern (e.g. “3 of 4 matches heavily rotated”) replaces what you set on its own.</li>
+<li>A <b>Welcome meeting</b> greets you the first time you set up a club (or a fresh set of preferences) &mdash; a short back-and-forth chat with Ast.Man and your DOF that walks through advice weighting, squad style, lineup setup, transfer budget and matchday alerts, takes you on to Squad depth to set up your squad, and ends with a reminder to visit anything you skipped and to save a profile so you can load straight past it next time.</li>
+<li>GafferBoard never shows your players&rsquo; raw hidden ability (the 1&ndash;200 CA/PA FM27 keeps secret) &mdash; ratings come from your Assistant Manager&rsquo;s 0.5&ndash;5.0&#9733; star judgement and the 1&ndash;20 attributes in the save. In <b>Realistic mode</b>, DOF and Ast.Man insight scales to their own FM27 attributes (30&ndash;100%), lifted toward your strongest specialist in that department, though critical warnings always get through. Your savegames and shortlists are only ever read, never written to.</li>
+</ul>
+<p class="tip"><b>Tip:</b> this page doesn't change anything in FM27 &mdash; it only tells GafferBoard how to weigh the advice it gives you.</p>
+<figure><a href="images/managerprofile.jpg"><img src="images/managerprofile.jpg" alt="GafferBoard manager and advice profile: tracked attribute baseline, advice weighting between Club, Manager, DOF and Assistant Manager, and footballing vision and priorities" loading="lazy"></a><figcaption>GafferBoard manager and advice profile: tracked attribute baseline, advice weighting between Club, Manager, DOF and Assistant Manager, and footballing vision and priorities</figcaption></figure>
+</article>
+<article data-id="club-overview"><h2>Overview &mdash; Squad key figures<span class="badge">v2.1</span></h2>
+<p>The first stop before tactics or recruitment: a key-figures read of the whole squad.</p><ul>
+<li>Squad rating, size, average ability/potential, average age, squad value and a running transfer plan total.</li>
+<li>Age distribution and <b>strength by unit</b> (goalkeepers, defence, midfield, attack) at a glance.</li>
+<li>Registration &amp; homegrown status across the next 3 seasons, and a contract-expiry timeline.</li>
+<li>Academy &amp; loan prospects worth tracking, pulled straight from your save.</li>
+<li>Four lists: <b>Best players</b>, <b>Best talents</b>, <b>Weakest positions</b> (by Score in your chosen tactic, one player per position) and <b>Weakest players</b> &mdash; measured against the league average for the position, with a <b>Loan players</b> toggle.</li>
+</ul>
+<figure><a href="images/squad-overview.jpg"><img src="images/squad-overview.jpg" alt="GafferBoard squad key figures: squad rating, size, average age, value and transfer plan, with age distribution, strength by unit, registration status and contract expiry" loading="lazy"></a><figcaption>GafferBoard squad key figures: squad rating, size, average age, value and transfer plan, with age distribution, strength by unit, registration status and contract expiry</figcaption></figure>
+</article>
+<article data-id="mp-tactics"><h2>Overview<span class="badge">v2.1</span></h2>
+<p>What Ast.Man shows when you open Tactics: your assistant, team form, injuries, match stats, how your lines compare with the league, season performance, squad needs and playing time.</p><ul>
+<li><b>Ast.Man profile</b> &mdash; your assistant's coaching and mental attributes, plus a staff-insight accuracy reading, and below it <b>Team form over time</b>: your last several matches with a match report, oldest to newest, with a dashed league-average line and mini possession / shots-on-target / pass-completion trends, plus an arrow comparing your newer form against your older form in the same window, and a <b>Season performance</b> card naming your best average ratings (minimum 3 apps) and who's scoring and assisting most against the chances he's actually getting (xG and xA).</li>
+<li><b>Injury risk &amp; availability history</b> for every player who's picked up knocks this season &mdash; three or more earlier injuries in the save is what GafferBoard treats as injury-prone.</li>
+<li><b>Positions vs. the league</b> &mdash; the average star level of your best players in each line, measured against every club in the division, with the league's best club at that position named for comparison; it's an average rating, not a grade out of 5, and a <b>Slots</b> line shows how many starters that position group has in each of your saved tactics.</li>
+<li><b>Squad needs</b> &mdash; a running count of positions that need attention, ones you're already planning for, and ones that are fine, plus a playing-time/unhappiness-risk list.</li>
+<li>The <b>Advice panel</b> (second screenshot below) sits behind the Ast.Man / DOF status pills at the bottom of every Tactics and Recruitment page &mdash; open it and it rates your squad out of 10 with the reasoning behind the number, then walks through playing time &amp; happiness, your next match and opponent, any setting you haven't looked at yet, gaps in your lineup &amp; tactics, fitness, player development, role fit and training effectiveness, each expandable for the detail behind it. It's the same advisor throughout the app, just opened wherever you happen to be.</li>
+<li><b>Strength by unit</b>, right above the score, reads differently depending on who you're asking: Ast.Man averages only your 1st and 2nd choice on the pitch in that line and flags how many positions are “thin” behind them, while the DOF averages the whole squad in that line (rating and age) since who actually starts is Ast.Man's concern, not his &mdash; so the same line can look fine to one and stretched to the other.</li>
+<li>The <b>Score breakdown</b> at the top is really two different scores: Ast.Man rates the match-ready XI (best 16 players, depth &amp; potential, youth), DOF rates the long-term squad with the same three ingredients plus age profile and findings from his own area (contracts, budget, transfers) &mdash; both measured against your league's level (5.0&#9733; is a typical club there), so the same squad can score differently from each advisor. A <b>What would raise the score</b> list underneath shows the exact points each fix is worth &mdash; clearing a critical or warning finding, lowering your average age, or lifting your weakest first-team players, each tagged with a precise gain like “+0.45”.</li>
+<li>A <b>Team match stats</b> card reads your own recent results against your underlying chances created and conceded (expected goals), to say whether your form has been lucky or unlucky rather than just good or bad, plus a crossing-effectiveness read and suggested changes with a concrete “Follow” action &mdash; each flagged if it's still a small sample.</li>
+</ul>
+<figure><a href="images/tactics-overview.jpg"><img src="images/tactics-overview.jpg" alt="GafferBoard Tactics overview: Assistant Manager profile, injury risk, positions vs. the league, team match stats and form over time" loading="lazy"></a><figcaption>GafferBoard Tactics overview: Assistant Manager profile, injury risk, positions vs. the league, team match stats and form over time</figcaption></figure>
+<figure><a href="images/astman-advice-panel.jpg"><img src="images/astman-advice-panel.jpg" alt="GafferBoard Ast.Man advice panel: squad score breakdown, playing time and happiness, next match and opponent info, unreviewed settings, lineup and tactics gaps, fitness, player development, role fit and training effectiveness" loading="lazy"></a><figcaption>GafferBoard Ast.Man advice panel: squad score breakdown, playing time and happiness, next match and opponent info, unreviewed settings, lineup and tactics gaps, fitness, player development, role fit and training effectiveness</figcaption></figure>
+</article>
+<article data-id="sq-lineup"><h2>Lineup<span class="badge">v2.1</span></h2>
+<p>Pick your matchday XI, with GafferBoard's own ranking of who should play where.</p><ul>
+<li>A pitch view of your formation with up to three choices per position and role, with optional Age, Stars, Score, Value and Contract on each.</li>
+<li><b>Role fit: FM / Own</b> chooses which attribute weights score your players: FM27&rsquo;s own Key and Preferable attributes, or yours. It never changes a player&rsquo;s real attributes. The <b>Role fit</b> link opens the editor, where you can set the lowest and highest value (1&ndash;20) each attribute needs for a role; Ast.Man and the DOF use them for role fit, targets and the buy strategy.</li>
+<li><b>Compare with</b> sets the level Score is measured against (your level, your team, or a league or cup), and <b>Loans</b> shows or hides loaned players.</li>
+<li><b>Keep my roles</b> keeps the roles you have chosen when the savegame is reloaded, and a one-click PNG export saves the lineup as an image.</li>
+<li><b>In Possession (IP) vs. Out of Possession (OOP)</b>: a player's best role often isn't the same with the ball as without it, so GafferBoard scores role fit separately for each phase &mdash; switch between the two to see the same XI rated both ways, rather than one blended number.</li>
+</ul>
+<figure><a href="images/lineup.jpg"><img src="images/lineup.jpg" alt="GafferBoard lineup: pitch view with up to four ranked candidates per position, star rating, score and value, role fit and keep-my-roles lock" loading="lazy"></a><figcaption>GafferBoard lineup: pitch view with up to four ranked candidates per position, star rating, score and value, role fit and keep-my-roles lock</figcaption></figure>
+</article>
+<article data-id="mp-depth"><h2>Squad depth<span class="badge">v2.1</span></h2>
+<p>Most useful at the start of a save: which formation your squad actually supports, who fits best where, and exactly which positions you're well stocked in versus thin on.</p><ul>
+<li>An <b>Overview</b> beside the pitch shows each position as <b>Ability</b>, <b>Depth</b> or <b>Role</b> (switch it off if you want a bigger pitch), and the pitch shows your players in order of choice for each role &mdash; the gaps are where you are thin.</li>
+<li><b>Best positions: 1/2/3</b> shows each player in his one, two or three best positions at once (left and right count as one), so you can see every option before you've settled on a formation &mdash; this is separate from <b>Role fit</b>, the attribute-weighting scheme (FM's own, or your own) shared with Lineup, which decides how any position is scored in the first place.</li>
+<li><b>All positions</b> toggle: on shows every position on the pitch, for exploring formations you don't currently play; off narrows the view to only the positions your actual tactic uses.</li>
+<li><b>Familiarity vs. Attributes vs. Combination</b>: Familiarity ranks by who knows the position best (FM's own 1&ndash;20 position rating, Score only breaks ties); Attributes ranks every position by attributes alone, no deduction for inexperience; Combination ranks positions he already knows by Score, with a deduction if he isn't Natural there &mdash; pick whichever matches how forgiving you want the depth chart to be.</li>
+<li>The arrow beside <b>Familiarity</b> and <b>Combination</b> sets the minimum position knowledge a player needs to be placed (e.g. &ldquo;Accomplished&rdquo;), and the <b>Best talents</b> toggle pulls in your top U21s from outside the first team.</li>
+<li><b>Transfer to lineup</b> carries a depth-chart arrangement straight over to the Lineup page once you're happy with it, and <b>In Possession</b> / <b>Out of Possession</b> split the pitch the same way as Lineup.</li>
+</ul>
+<figure><a href="images/squad-depth.png"><img src="images/squad-depth.png" alt="GafferBoard squad depth: position-by-position ability map, three-tier depth per role on the pitch, familiarity and attribute views, and a transfer-to-lineup button" loading="lazy"></a><figcaption>GafferBoard squad depth: position-by-position ability map, three-tier depth per role on the pitch, familiarity and attribute views, and a transfer-to-lineup button</figcaption></figure>
+</article>
+<article data-id="mp-squad"><h2>Player analysis<span class="badge">v2.1</span></h2>
+<p>Score every player in your squad against a role, and see exactly why they fit &mdash; or don't.</p><ul>
+<li><b>Stats</b> and <b>Attributes</b> can be shown one at a time or side by side. Stats shows season output (goals, assists, xG, pass %, tackles, aerials and more, as raw <b>Value</b> or <b>Percentile</b>); the Attributes button steps between all attributes, those for the IP role, the OOP role, both, and off. Right-click a position button or a column header to choose columns.</li>
+<li><b>Role fit</b> weighting &mdash; FM's standard key attributes or your own weights &mdash; shared with Lineup, so changing it here changes it everywhere.</li>
+<li>Sort, filter and colour-code so the standouts (and the weak links) jump out immediately, with a <b>Strengths &amp; weaknesses</b> column and a <b>Compare with</b> dropdown (your level, your team, or another league/tournament).</li>
+<li>Open any player's own <b>report card</b> &mdash; a 7-tab window, four shown below: <b>Player card</b> (ratings, attributes, contract at a glance), <b>Roles &amp; playing style</b> (click any role he could play to re-evaluate him in it on the spot, with key attributes for that role and his season numbers against it), <b>Performance</b> (season totals, per-90s, lucky-or-unlucky xG read, league rank and recent-form strip), and <b>Ast.Man</b> (the verdict and the reasoning behind it, strengths, weaknesses, playing time vs. agreed role, rotation &amp; depth and contract advice, all in plain language) &mdash; plus <b>Contract &amp; plan</b> and <b>Career</b>, not pictured.</li>
+<li>The <b>Compare</b> tab opens a side-by-side table: add players from your shortlist or your own squad by search, row by row, with the best value in each row marked green, and a one-click <b>Save as image</b> to keep the comparison outside the app.</li>
+</ul>
+<p class="tip"><b>Tip:</b> switching between FM's own role weights and your own doesn't touch anyone's real attributes &mdash; only how GafferBoard scores the fit, so you can compare “by the book” and “my way” side by side.</p>
+<figure><a href="images/player-analysis.jpg"><img src="images/player-analysis.jpg" alt="GafferBoard player analysis table: 36 stat and rating columns per player, value or percentile vs the league, with role fit and strengths and weaknesses" loading="lazy"></a><figcaption>GafferBoard player analysis table: 36 stat and rating columns per player, value or percentile vs the league, with role fit and strengths and weaknesses</figcaption></figure>
+<figure><a href="images/player-profile.jpg"><img src="images/player-profile.jpg" alt="GafferBoard player report card: positions, role fit, full attribute breakdown, hidden attributes, traits and contract clauses" loading="lazy"></a><figcaption>GafferBoard player report card: positions, role fit, full attribute breakdown, hidden attributes, traits and contract clauses</figcaption></figure>
+<figure><a href="images/player-roles-tab.jpg"><img src="images/player-roles-tab.jpg" alt="GafferBoard player report, Roles &amp; playing style tab: roles he can play in and out of possession, key attributes for the role, and key numbers for the role vs the league" loading="lazy"></a><figcaption>GafferBoard player report, Roles &amp; playing style tab: roles he can play in and out of possession, key attributes for the role, and key numbers for the role vs the league</figcaption></figure>
+<figure><a href="images/player-performance-tab.png"><img src="images/player-performance-tab.png" alt="GafferBoard player report, Performance tab: season stats by category, lucky-or-unlucky xG and xA read, league rank and recent form over the last 10 matches" loading="lazy"></a><figcaption>GafferBoard player report, Performance tab: season stats by category, lucky-or-unlucky xG and xA read, league rank and recent form over the last 10 matches</figcaption></figure>
+<figure><a href="images/player-astman-tab.png"><img src="images/player-astman-tab.png" alt="GafferBoard player report, Ast.Man tab: recommendation with reasoning, strengths and weaknesses, playing time vs agreed role, rotation and depth, and contract advice" loading="lazy"></a><figcaption>GafferBoard player report, Ast.Man tab: recommendation with reasoning, strengths and weaknesses, playing time vs agreed role, rotation and depth, and contract advice</figcaption></figure>
+</article>
+<article data-id="mp-weekly"><h2>Weekly Report<span class="badge">v2.1</span></h2>
+<p>Every upcoming fixture at a glance, with a recommendation for each and a week-level rotation plan.</p><ul>
+<li>Your next five fixtures in one strip &mdash; opponent quality, your recent form, and days until each match.</li>
+<li>A card per upcoming match: a priority call (full-strength XI vs. rotate), the reasons for it, a recommended tactic with a one-click <b>Use Tactic</b> button, and your chance to win.</li>
+<li>A <b>head-to-head &amp; side-by-side</b> table comparing your squad to the next two opponents &mdash; quality, attack pace vs. centre-backs, possession, xG, aerials, fouls, goalkeeping, by position.</li>
+<li><b>The week at a glance</b>: a congested-week flag when two matches land close together, a fatigue/sharpness watch list, and a tactical tip (e.g. an exposed flank) worth exploiting that week.</li>
+<li>Squad registration status for your competition is in the Assistant Manager window at the bottom of the Tactics pages.</li>
+</ul>
+<figure><a href="images/weekly-report.png"><img src="images/weekly-report.png" alt="GafferBoard weekly report: upcoming fixtures strip, per-match priority recommendations, head-to-head comparison table and a week-at-a-glance rotation plan" loading="lazy"></a><figcaption>GafferBoard weekly report: upcoming fixtures strip, per-match priority recommendations, head-to-head comparison table and a week-at-a-glance rotation plan</figcaption></figure>
+</article>
+<article data-id="mp-prematch"><h2>Pre-Match &mdash; Opponent info<span class="badge">v2.1</span></h2>
+<p>A scout report on your next opponent, built from the save, with concrete duels to exploit.</p><ul>
+<li>A scout report of the opponent's shape and style, with their strengths explained in plain terms &mdash; and whether you need to act on each one. The style itself is read straight from the save, but their statistical strengths are GafferBoard's own estimate from their match stats against the league average, since the save doesn't store what the opposing manager actually tells his team to do.</li>
+<li>A <b>head-to-head duels table</b> flagging individual match-ups to exploit, player by player.</li>
+<li>An Ast.Man panel suggesting who to start, weighing match type, the playing time you've agreed with each player, and the match after this one &mdash; flagging anyone worth resting with his condition now against his projected condition for that next match, and who could step in.</li>
+</ul>
+<figure><a href="images/prematch-opponent.jpg"><img src="images/prematch-opponent.jpg" alt="GafferBoard pre-match opponent info: scout report, head-to-head duels table and Ast.Man player selection advice" loading="lazy"></a><figcaption>GafferBoard pre-match opponent info: scout report, head-to-head duels table and Ast.Man player selection advice</figcaption></figure>
+</article>
+<article data-id="mp-prematch-plan"><h2>Pre-Match &mdash; Game plan<span class="badge">v2.1 &middot; Coming soon</span></h2>
+<p>A suggested game plan with AI tactical tweaks for the match ahead.</p><ul>
+<li>Tactical tweaks with a one-line reason for each, plus a short <b>walk-out card</b> summarising your plan before kickoff.</li>
+<li>Per-player opposition instructions, built from the real match-up data.</li>
+</ul>
+<p class="tip"><b>Tip:</b> Game plan is still marked “Coming soon” in v2.1 &mdash; this screenshot is a preview of what's planned, carried over unchanged from the last release.</p>
+<figure><a href="images/prematch-gameplan.png"><img src="images/prematch-gameplan.png" alt="GafferBoard pre-match game plan: tactical tweaks, walk-out card and opposition instructions per player" loading="lazy"></a><figcaption>GafferBoard pre-match game plan: tactical tweaks, walk-out card and opposition instructions per player</figcaption></figure>
+</article>
+<article data-id="mp-live"><h2>Match<span class="badge">v2.1</span></h2>
+<p>In-match shouts and tactical tweaks, with the reasoning and clash warnings spelled out so you're not guessing live.</p><ul>
+<li>A simple <b>Us / Them</b> goal stepper sets the score situation, which both the shout and the tweaks below key off &mdash; change the score, and the highlighted suggestions move with it.</li>
+<li><b>Shouts during the match</b>: the suggested shout for that score and time, with the expected reaction.</li>
+<li><b>Team tweaks</b> shown in opposing pairs (Play With More Urgency vs. Work Ball Into Box, High Press vs. Low Block, and more), each with what it does, when to use it, and a <b>Fits now</b> flag when the current match state matches &mdash; plus a <b>Final minutes (75+)</b> toggle for tweaks that only make sense late on.</li>
+<li>Clash warnings on every tweak, so you don't stack two that cancel each other out &mdash; though as the panel itself says, these are options, not orders: you decide how many changes to make before each match, since every change has a cost.</li>
+<li>Individual tweaks below the team panel, for in-match instructions to a single player.</li>
+</ul>
+<figure><a href="images/match.png"><img src="images/match.png" alt="GafferBoard match: team-talk shout intensity with an expected reaction, paired team tweaks with triggers, fits-now flags and clash warnings, plus individual tweaks" loading="lazy"></a><figcaption>GafferBoard match: team-talk shout intensity with an expected reaction, paired team tweaks with triggers, fits-now flags and clash warnings, plus individual tweaks</figcaption></figure>
+</article>
+<article data-id="an-office"><h2>DOF overview<span class="badge">v2.1</span></h2>
+<p>Your Director of Football's own read on the squad, built from your save rather than a generic checklist.</p><ul>
+<li>Findings &amp; priorities &mdash; wage payroll against budget, registration status, strongest unit, age profile, matchday fitness, depth quality, physical profile and peak sell-high windows, each with the reasoning spelled out.</li>
+<li>Flags where quality drops off behind your first choice, where a sale would leave a real gap, and which players are in their peak resale window right now.</li>
+<li><b>Sale</b> list: the DOF compares his own sell/keep view against your actual sale list, player by player, and says plainly where he agrees or disagrees and why.</li>
+<li>A compact <b>DOF profile</b> panel with two tabs of its own &mdash; <b>Transfer window</b> (budget, wage room, his plan, who he'd sell) and <b>On my desk</b> (a flagged inbox: long-term injuries, contracts with 6 months or less left, sell-now candidates, shortlist players he knows too little about, and wages over budget), with a dot for anything you haven't looked at yet.</li>
+<li>Shortlist suggestions for your priority positions sit on the same page as the findings, matched against each player's real FM27 position &mdash; no second screen to flip to, and a candidate still short on scouting is flagged <b>Not scouted enough yet</b> rather than silently recommended.</li>
+</ul>
+<figure><a href="images/sportingdirectoradvise.jpg"><img src="images/sportingdirectoradvise.jpg" alt="GafferBoard DOF findings and priorities: wage payroll, registration status, squad strength, depth quality, physical and age profile, with shortlist suggestions for priority positions on the same page" loading="lazy"></a><figcaption>GafferBoard DOF findings and priorities: wage payroll, registration status, squad strength, depth quality, physical and age profile, with shortlist suggestions for priority positions on the same page</figcaption></figure>
+</article>
+<article data-id="an-contracts"><h2>Contracts &amp; wages<span class="badge">v2.1</span></h2>
+<p>Which contracts need action, in what order, and why &mdash; plus a playing-time check against what you promised.</p><ul>
+<li>Filter by seasons-to-expiry, star level, talent age/potential and veteran age, then an overall <b>contract risk</b> reading (e.g. “Elevated risk”) with the share of first-choice players affected.</li>
+<li><b>Critical</b> and <b>Warning</b> call-outs listing exactly who, with months left and an Ast.Man urgency tag (e.g. “no rush”).</li>
+<li>A per-player advice table (extend, review, sell or let go) &mdash; current and potential star rating, expiry year, wage, and the reason in plain English.</li>
+<li>Ast.Man and your DOF don't always agree on urgency: Ast.Man has his own fixed watch-window for first-choice players and won't call a contract urgent until it's inside it, while the DOF goes by whatever limits you've set in the filters above &mdash; so a contract the DOF already lists as Critical or Warning can still carry an <b>Ast.Man: no rush</b> tag if it hasn't reached his own fixed point yet.</li>
+<li><b>Playing time</b> underneath checks squad-role promises against real minutes: for every player it's starts out of the matches actually available to him, against the start share his contract role implies (substitute appearances don't count as a start) &mdash; flagging who's underplayed for their role (sell/loan candidates), who's overplaying a lower role (expect a contract demand), and who's played the least overall.</li>
+<li>A <b>Wage vs contribution</b> table flags only the players worth a second look: each one's share of the wage bill is set against his share of first-team minutes and his average rating (needs 5 matches; early in the season it falls back to last season's frozen numbers), surfacing who's clearly overpaid and who's quietly good value.</li>
+</ul>
+<figure><a href="images/contracts-wages.jpg"><img src="images/contracts-wages.jpg" alt="GafferBoard contracts and wages: contract risk banner, critical and warning renewal flags, an extend/review advice table and a playing-time check against agreed roles" loading="lazy"></a><figcaption>GafferBoard contracts and wages: contract risk banner, critical and warning renewal flags, an extend/review advice table and a playing-time check against agreed roles</figcaption></figure>
+</article>
+<article data-id="an-succession"><h2>Squad development<span class="badge">v2.1</span></h2>
+<p>Position-by-position succession planning, so an ageing spine doesn't catch you out.</p><ul>
+<li>The <b>Position &amp; succession</b> tab shown here: every position marked well covered, building up, or needing attention &mdash; with the reasoning (age, contract, readiness) spelled out, plus season-by-season risk alerts for when a key age or contract/wage cliff lands with no successor ready.</li>
+<li>Best youth replacement per position with a readiness percentage, and the season a switch becomes realistic.</li>
+<li>Five more tabs along the top cover the rest of the picture: <b>Best players, promotions &amp; loans</b>, <b>Transfer Priorities</b>, <b>Targets</b>, <b>Shortlist quality</b> and <b>Notes &amp; plans</b>.</li>
+<li>On <b>Shortlist quality</b>: every shortlisted player is sorted into First team / U21 / U18 by comparing him against your own squad's level at that position, not a fixed star threshold, then each cell shows how many, their current stars (average / best) and potential stars (average / best), with an “Own” count for comparison. A position reads Gap now, Future need, Thin or Covered depending on what's missing, and a player can be flagged weak even when the count looks fine &mdash; numbers on the shortlist don't help if none of them are actually good enough.</li>
+<li>On <b>Targets</b>: you agree with the DOF on which positions to strengthen (optionally filled in one click from Transfer Priorities' own top needs), and for each one whether you're after a new 1st/2nd/3rd choice or a talent for the future, with a minimum star level and maximum age. The DOF then ranks shortlist players against those targets with his own criteria locked &mdash; you only control how much each factor counts (role fit, level now, potential, fee vs budget, value for money, wage within room), and he returns a Target / Consider / Scout / Pass verdict per player, checked live against your fee pot and wage room.</li>
+<li>On <b>Transfer Priorities</b>: a <b>Strategy A / Strategy B</b> choice for your transfer budget &mdash; A puts most of the money behind one top target, B splits it across two or more signings &mdash; with the DOF recommending one for your squad, budget and shortlist, though you can pick the other. Candidates underneath are tagged <b>Buy</b>, <b>Check price</b>, <b>Follow</b> or <b>Avoid</b>, each with the reason (no upgrade on your current player, fee above your pot, wage above your room, fewer minutes played than the incumbent).</li>
+</ul>
+<figure><a href="images/recruitment-succession.jpg"><img src="images/recruitment-succession.jpg" alt="GafferBoard position coverage and succession: well-covered, building-up and at-risk positions, with youth readiness and contract-cliff alerts" loading="lazy"></a><figcaption>GafferBoard position coverage and succession: well-covered, building-up and at-risk positions, with youth readiness and contract-cliff alerts</figcaption></figure>
+</article>
+<article data-id="sq-planning"><h2>Squad planning (transfers)<span class="badge">v2.1</span></h2>
+<p>Plan sales, loans and replacements against your club's real budget &mdash; not a guess.</p><ul>
+<li>Every position, from GK to SC, with your current squad depth listed underneath &mdash; loan or sell flags (shown as tags on a player) are yours to set.</li>
+<li>An <b>est. sales / est. buys / net balance</b> summary at the top, updating live as you flag players and add planned replacements.</li>
+<li><b>Copy [season] to:</b> carries this season's plan forward to the next 1&ndash;2 seasons in one click, instead of rebuilding it from scratch.</li>
+<li>HGN/HGC-aware registration rules, so a plan that looks good on paper doesn't break registration later.</li>
+</ul>
+<figure><a href="images/recruitment-squadplanning.jpg"><img src="images/recruitment-squadplanning.jpg" alt="GafferBoard squad planning: every position with its current squad, players flagged for loan or sale, a planned-replacements column and an estimated sales/buys/net balance summary" loading="lazy"></a><figcaption>GafferBoard squad planning: every position with its current squad, players flagged for loan or sale, a planned-replacements column and an estimated sales/buys/net balance summary</figcaption></figure>
+</article>
+<article data-id="an-windows"><h2>Transfer Windows<span class="badge">v2.1</span></h2>
+<p>Every transfer window for your league, hand-coded rather than guessed from the save.</p><ul>
+<li>A <b>Past transfers</b> panel on the left (sales/buys actually completed), then every upcoming window &mdash; summer and winter, several seasons out &mdash; as its own card with sales/buys/balance and wage change.</li>
+<li>A summary strip across the top: FM27's starting budget, projected remaining budget, and projected wage headroom, all tracked window to window.</li>
+<li>Deals you've planned (in Squad planning or the DOF's shortlist) slot straight into the window they're set for, so these numbers always reflect your actual plan &mdash; shown here on a save with no deals planned yet, so every window reads £0.</li>
+</ul>
+<p class="tip"><b>Tip:</b> FM27 doesn't expose which window applies to which competition &mdash; GafferBoard's window dates are hand-coded per league/competition so this stays correct even for unusual calendars.</p>
+<figure><a href="images/transferoverview.jpg"><img src="images/transferoverview.jpg" alt="GafferBoard transfer windows: a past-transfers panel plus each upcoming summer and winter window with its own sales, buys, balance and wage figures, and a starting-budget/wage-headroom summary" loading="lazy"></a><figcaption>GafferBoard transfer windows: a past-transfers panel plus each upcoming summer and winter window with its own sales, buys, balance and wage figures, and a starting-budget/wage-headroom summary</figcaption></figure>
+</article>
+<article data-id="mp-training"><h2>Weekly training plan<span class="badge">v2.1</span></h2>
+<p>A rolling month of suggested training, matched against your fixture congestion.</p><ul>
+<li>A training-effectiveness (TE) gauge per saved tactic &mdash; FM27 doesn't store TE in the save, so you read it off the in-game TE bar for each tactic and enter it here yourself; with the tactic in use and its TE entered, Ast.Man recommends the tactical plan below 50 % and the growth plan from 50 % up. The zones (critical below 50, maintenance 50&ndash;74, optimal 75+) and the session weights behind them come from community testing (FM-Arena, FMPortugal, Sortitoutsi), not from Sports Interactive, and different sources disagree on exact session counts &mdash; treat the numbers as guidance, not gospel.</li>
+<li>A rolling month, four weeks at a time on a narrower screen and five on a wider one, each tagged Tactical plan, Maintenance plan or Growth plan, with session load, intensity and how many days the plan differs from FM's own suggestion.</li>
+<li>Rest, travel and match days are respected automatically around your real fixture list.</li>
+</ul>
+<figure><a href="images/training-week.jpg"><img src="images/training-week.jpg" alt="GafferBoard weekly training plan: a rolling month of suggested training schedules with load and intensity, plus a training-effectiveness gauge per tactic" loading="lazy"></a><figcaption>GafferBoard weekly training plan: a rolling month of suggested training schedules with load and intensity, plus a training-effectiveness gauge per tactic</figcaption></figure>
+</article>
+<article data-id="tr-personal"><h2>Individual training<span class="badge">v2.1</span></h2>
+<p>Per-player development focus, matched to whichever tactic is actually in use.</p><ul>
+<li>A suggested focus per player (Agility and Balance, Resistance, Quickness, Playing position, and more) with the specific attribute gap behind it in the <b>Why</b> column.</li>
+<li><b>IP/OOP role dropdowns</b> per player &mdash; set his in-possession and out-of-possession roles separately, each with its own role-fit percentage, since the two phases often call for different strengths &mdash; plus a colour-coded strip of each player's key attributes.</li>
+<li>A <b>No physical gap</b> flag for players who are already physically ready, pointing you toward positional training instead of wasted physical work.</li>
+<li>Each player&rsquo;s training <b>intensity</b> from the save, and a <b>Compare with</b> choice for the level the suggestions are measured against. The tactic switcher at the top decides which tactic is used.</li>
+</ul>
+<figure><a href="images/individual-training.png"><img src="images/individual-training.png" alt="GafferBoard individual training: training-effectiveness gauge per tactic, per-player suggested focus with reasons, IP/OOP role fit and colour-coded key attributes" loading="lazy"></a><figcaption>GafferBoard individual training: training-effectiveness gauge per tactic, per-player suggested focus with reasons, IP/OOP role fit and colour-coded key attributes</figcaption></figure>
+</article>
+<article data-id="mp-dev"><h2>Development &mdash; mentoring groups<span class="badge">v2.1</span></h2>
+<p>Mentoring groups built from the personalities already in your save.</p><ul>
+<li><b>Current mentoring groups in save</b> shown first &mdash; exactly what you've actually set up right now.</li>
+<li>Underneath, GafferBoard's own <b>suggested groups</b>: a 1st- and 2nd-choice mentor per group, built from personality compatibility rather than just mirroring what's already set, with a <b>Swap in</b> flag whenever another senior player would be a better example for that group than the one currently leading it.</li>
+<li>A straight count of young players covered vs. not, and exactly why a player has no mentor (already strong personality, or no eligible senior left).</li>
+<li>A “move up to First Team training” suggestion per promising U18/U21, weighing ability now against growth lost.</li>
+<li>Beside the groups, <b>Player development between saves</b>: GafferBoard quietly stores a small snapshot of your squad on this PC every time you load the save, and once two snapshots are at least four weeks apart in the same career, it sorts players into Ahead of expectations, Stagnating or Declining &mdash; judged against what their age and potential suggest, not just raw growth. The same trend line (stars at each snapshot) also shows on a player's own report card.</li>
+</ul>
+<figure><a href="images/training-mentoring.jpg"><img src="images/training-mentoring.jpg" alt="GafferBoard mentoring groups: suggested mentors and mentees per group, with young players covered and without a mentor explained" loading="lazy"></a><figcaption>GafferBoard mentoring groups: suggested mentors and mentees per group, with young players covered and without a mentor explained</figcaption></figure>
+</article>
+<article data-id="club-staff-a"><h2>First team / U21 / U18 staff<span class="badge">v2.1</span></h2>
+<p>Every coaching, recruitment and medical role at the club, scored against the league's best.</p><ul>
+<li>Three categories &mdash; <b>Coaching &amp; Match Analysis</b>, <b>Recruitment</b>, <b>Medical &amp; Sports Science</b> &mdash; each broken down role by role (Assistant Manager, Coach, Chief Scout, Physio, and more), plus a <b>DDM</b> column (Determination + Level of Discipline + Motivating, max 60) &mdash; the foundation score behind every coach's rating.</li>
+<li>Per role: how many staff you have in it, your best-rated person, the league's best at that role, and the exact <b>gap</b> between the two.</li>
+<li>A full roster table alongside it, sortable by Stars or Attributes, with a <b>Staff league comparison</b> panel on the right: your best value in each attribute against the league's median club and its best, colour-coded against your own usual rank rather than a flat scale, so a department that's quietly weaker than the rest of your club stands out red even if it isn't the worst in the league &mdash; with a one-line “strengthen this first” pointer to whichever area trails the league most, and, on any specific hire, a plain affordability read against your current wage room.</li>
+<li>A <b>Replace / terminate</b> drop zone per department: drag a staff member onto it, or just click the dot beside his name to mark him yellow (consider) or red (terminate), with your own note saved alongside it automatically &mdash; plus a search box to jump straight to one staff member, and the same view for First Team, U21 and U18 staff.</li>
+</ul>
+<figure><a href="images/club-staff.jpg"><img src="images/club-staff.jpg" alt="GafferBoard staff overview: coaching and match analysis, recruitment, and medical and sports science staff counts, star ratings and gap to league best, by role" loading="lazy"></a><figcaption>GafferBoard staff overview: coaching and match analysis, recruitment, and medical and sports science staff counts, star ratings and gap to league best, by role</figcaption></figure>
+</article>
+<article data-id="club-coachcalc"><h2>Coach calculator<span class="badge">v2.1</span></h2>
+<p>Work out who should coach what, backed by a community-estimated formula calibrated against real FM27 coaches.</p><ul>
+<li>Works out the <b>best coaching setup for your actual staff</b>: nine categories &mdash; Attacking/Defending/Possession Tactical &amp; Technical, Goalkeeping, Fitness, Set Pieces &mdash; each assigned to whoever on your staff scores best, checked against the real star rating FM27 gives that coach, with a formula-check accuracy line at the top (the formula is calibrated against 22 real FM27 coaches).</li>
+<li><b>Scouting a coach before you sign him</b>: enter his attributes (1&ndash;20) straight into the calculator &mdash; your own staff or anyone you're scouting &mdash; to see the exact predicted rating, not just the rounded star badge used elsewhere.</li>
+<li>A full staff table with 1st/2nd/3rd choice per category, so you know who's next in line if someone leaves, plus a <b>Max categories per coach</b> limit so GafferBoard doesn't stack everything onto your single best coach &mdash; it then picks the next-best coach wherever that gives the most stars overall.</li>
+<li>The formula <b>improves itself</b>: feeding in a coach's known real values teaches it, and GafferBoard shows the before/after &mdash; e.g. an exact-match share rising from one percentage to a higher one &mdash; so you can see the calibration actually working.</li>
+</ul>
+<p class="tip"><b>Tip:</b> the formula is a community estimate (FM Inside, Sports Interactive forum, FM Workbench) &mdash; not an official source, and it says so on the page.</p>
+<figure><a href="images/coach-calculator.jpg"><img src="images/coach-calculator.jpg" alt="GafferBoard coach calculator: category scores per coach and recommended coaching staff assignments, calibrated against real FM27 coaches" loading="lazy"></a><figcaption>GafferBoard coach calculator: category scores per coach and recommended coaching staff assignments, calibrated against real FM27 coaches</figcaption></figure>
+</article>
+<article data-id="club-resp"><h2>Responsibilities<span class="badge">v2.1</span></h2>
+<p>Who's best suited to every staff responsibility at the club, by category.</p><ul>
+<li>Eight categories on the left &mdash; Staff, Scouting, Transfers &amp; Contracts, Media, Training, Tactics, Match Day, Set Pieces &mdash; each opening into its own list of individual responsibilities (handling team selection, deciding who undertakes coaching courses, renewing a specific department's contracts, and more).</li>
+<li>GafferBoard's top pick per responsibility, with a runner-up listed for each, so cover is never a guess.</li>
+<li>Based on the real staff attributes behind each responsibility in FM27, not a reputation score. Only people FM lets you pick are suggested, and your own manager only where enough of your attributes are known.</li>
+<li>A <b>Staff changes since last time</b> alert flags anyone whose best fit has shifted since you last checked (a new arrival overtaking the current pick, or someone no longer covering a role) &mdash; dismiss it once you've seen it.</li>
+</ul>
+<figure><a href="images/club-responsibilities.jpg"><img src="images/club-responsibilities.jpg" alt="GafferBoard recommended staff per responsibility: team selection, recruitment, coaching courses and contract renewals, by category" loading="lazy"></a><figcaption>GafferBoard recommended staff per responsibility: team selection, recruitment, coaching courses and contract renewals, by category</figcaption></figure>
+</article>
+<article data-id="club-finance"><h2>Club finance<span class="badge">v2.1</span></h2>
+<p>A full financial picture &mdash; balance, wage trajectory, sponsors and stadium &mdash; not just this month's number.</p><ul>
+<li>Headline KPIs: balance, income/month, spending/month, result/month, wages-to-income ratio, net transfers (12 months), and wage/transfer budget used.</li>
+<li>A 12- or 36-month <b>income, spending and balance</b> chart, with the lowest balance point and biggest income month called out automatically.</li>
+<li>A <b>wage bill projection</b> across your next transfer windows, built from your actual transfer plan, with the dots marking a big jump (red) or drop (green) &mdash; it only counts planned sales and signings, not contract expiries, since those can still be renewed.</li>
+<li>Stadium &amp; corporate facilities (capacity, expansion room, facilities rating) and a full active-sponsorships list with expiry years and annual value.</li>
+<li>A plain-language verdict (e.g. “Club is growing commercially”) plus footnotes on expiring deals and balance trend.</li>
+</ul>
+<figure><a href="images/club-finance.png"><img src="images/club-finance.png" alt="GafferBoard club finances: balance, income, spending and result per month, a 12/36-month income-spending-balance chart, a wage-bill projection across transfer windows, stadium and sponsorship details" loading="lazy"></a><figcaption>GafferBoard club finances: balance, income, spending and result per month, a 12/36-month income-spending-balance chart, a wage-bill projection across transfer windows, stadium and sponsorship details</figcaption></figure>
+</article>
+</main>
+</div>
+<footer><span>This guide was written with AI assistance.</span><span><a href="../">GafferBoard homepage</a> &middot; <a href="https://ko-fi.com/jrmp77">Support on Ko-fi</a></span></footer>
+<script>
+var alias={'club-staff-u21':'club-staff-a','club-staff-u18':'club-staff-a'};
+function show(){
+  var id=location.hash.slice(1);id=alias[id]||id;
+  var list=[].slice.call(document.querySelectorAll('article'));
+  var page=list.filter(function(a){return a.dataset.id===id})[0]||list[0];
+  list.forEach(function(a){a.classList.toggle('on',a===page)});
+  [].forEach.call(document.querySelectorAll('nav a'),function(a){
+    var on=a.getAttribute('href')==='#'+page.dataset.id;a.classList.toggle('on',on);
+    if(on)a.scrollIntoView({block:'nearest'});
+  });
+  window.scrollTo(0,0);
+}
+window.addEventListener('hashchange',show);show();
+</script>
+</body>
+</html>
