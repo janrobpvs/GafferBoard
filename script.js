@@ -49,6 +49,7 @@
     wn4: '<strong>Mer fra savet:</strong> roller med og uten ball, keeperegenskaper, treningsintensitet, kontraktsklausuler og sponsoravtaler.',
     wn5: '<strong>Kampforberedelse og analyse:</strong> motstanderens formasjon leses fra de siste kampene deres, og spilleranalysen viser statistikk og egenskaper side om side.',
     wn6: '<strong>GBpedia:</strong> hjelp til hver side, ett klikk fra toppmenyen (på engelsk).',
+    wn7: '<strong>Feilretting:</strong> speilvendt høyre og venstre i enkelte taktikker, Tilbake og Frem, autolagring, mappevinduene etter omstart, og lønnsperioden i budsjettvarselet.',
     sumH: 'Sjekksummer og VirusTotal',
     sumP: 'Treffene på .exe-filen (APEX, Bkav og Microsoft) er automatiske gjetninger som selvutpakkende programmer ofte får; vi mener de er falske. Portable ZIP har ingen treff, så vi anbefaler den.',
     dlRec: 'Vi anbefaler portable ZIP: pakk ut og start GafferBoard.exe. Antivirusprogrammer reagerer sjeldnere på den enn på den ene .exe-filen.',
